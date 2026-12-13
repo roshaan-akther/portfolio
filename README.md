@@ -90,7 +90,9 @@ Each of these was a team participation.
 
 ## This repository
 
-No build step. Open `index.html` in a browser, or serve the folder locally:
+Deployed on Vercel at https://roshaanakther.vercel.app/. No build step: Vercel serves the repository root as static files.
+
+To preview locally, open `index.html` in a browser, or serve the folder:
 
 ```bash
 python3 -m http.server 8000
@@ -109,7 +111,7 @@ Keep these files together in the repository root:
 | `favicon.svg` | Browser tab icon |
 | `apple-touch-icon.png` | 180x180 home-screen icon |
 
-Social preview and canonical URLs are absolute and currently point at `https://roshaan-akther.github.io/portfolio/`. If the site moves to a custom domain, update the `<link rel="canonical">`, the `og:url`, `og:image`, `twitter:image` tags, and the `url` and `image` fields in the JSON-LD block.
+Social preview and canonical URLs are absolute and currently point at `https://roshaanakther.vercel.app/`. If the site moves to a custom domain, update the `<link rel="canonical">`, the `og:url`, `og:image`, `twitter:image` tags, and the `url` and `image` fields in the JSON-LD block.
 
 ## Contact
 
