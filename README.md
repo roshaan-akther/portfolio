@@ -47,7 +47,7 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 ## Experience
 
 - **openvoidnet LLC, Jun 2026 to present:** Founded the company. Built Voidnet to check credentials and access, route requests to publishers, and count usage. Runs Voidnet in spare time and is looking for a full-time position.
-- **SN Constructions, Aug 2025 to Nov 2025:** IT Technician, alongside openvoidnet.
+- **SN Constructions, Aug 2025 to Nov 2025:** IT Technician, alongside openvoidnet. Responsibilities included compliance handling, scheduling and managing works, and project handling.
 
 ## Selected work
 
