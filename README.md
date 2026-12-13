@@ -1,54 +1,90 @@
 # NM. Roshaan Akther | Systems Engineer
 
-A single-page portfolio for NM. Roshaan Akther, built for recruiters and hiring managers. Open to full-time AI Engineer, Systems Engineer, and Product Development roles worldwide.
+NM. Roshaan Akther (also known as Roshaan Akther) is a Sri Lankan systems engineer based in Sammanthurai, Sri Lanka. He founded openvoidnet LLC, the company behind Voidnet and VoidAI. He is open to full-time AI Engineer, Systems Engineer, and Product Development roles worldwide, with onsite work preferred.
 
-## Open the page
+## At a glance
 
-No build step, no dependencies to install.
+| Field | Detail |
+| --- | --- |
+| Full name | NM. Roshaan Akther |
+| Also known as | Roshaan Akther |
+| Nationality | Sri Lankan |
+| Based | Sammanthurai, Sri Lanka |
+| Target roles | AI Engineer, Systems Engineer, Product Development |
+| Availability | Open to full-time work in any country, onsite preferred, remote considered |
+| Preferred countries | UAE, Australia, United States |
+| Visa | Can obtain a UAE visa. Sponsorship required for other countries |
+| Founded | openvoidnet LLC, June 2026 |
+| Languages | Tamil (native), English (near fluent), Sinhala (basic) |
+| Email | roshaanakther.nrf@gmail.com |
 
-- Double-click `index.html`, or
-- Serve the folder locally:
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/roshaanakther
+- GitHub: https://github.com/roshaan-akther
+- Website: https://openvoidnet.com
+- X: https://x.com/Roshaanakther
+- Instagram: https://www.instagram.com/roshaanakther
+- Facebook: https://www.facebook.com/roshaanakther
+- Medium: https://medium.com/@roshaanakther.nrf
+- DEV: https://dev.to/roshaanakther
+- Hugging Face: https://huggingface.co/RoshaanAkther
+- Peerlist: https://peerlist.io/roshaanakther
+- ORCID: https://orcid.org/0009-0008-7913-0866
+
+## openvoidnet LLC
+
+openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public beta. It is a developer gateway and marketplace where MCP tools, agents, and models are published once and called through one URL and access key. VoidAI is the consumer chat interface powered by Voidnet.
+
+- Website: https://openvoidnet.com
+- GitHub organisation: https://github.com/openvoidnet
+- LinkedIn company page: https://www.linkedin.com/company/openvoidnet
+- X: https://x.com/openvoidnet
+- Hugging Face organisation: https://huggingface.co/openvoidnet
+- npm package: https://www.npmjs.com/package/openvoidnet
+- PyPI package: https://pypi.org/project/openvoidnet/
+
+## Experience
+
+- **openvoidnet LLC, Jun 2026 to present:** Founded the company. Built Voidnet to check credentials and access, route requests to publishers, and count usage. Runs Voidnet in spare time and is looking for a full-time position.
+- **SN Constructions, Aug 2026 to Nov 2026:** IT Technician, alongside openvoidnet.
+
+## Selected work
+
+- [voidnet-cli](https://github.com/openvoidnet/voidnet-cli): Go command-line client for Voidnet. Browser PKCE login, publisher commands, buyer calls, dry runs, MCP tools, OAuth token creation, JWKS, RFC 8414 and RFC 9728 metadata, LLM chat completions and model listing. Apache 2.0.
+- [webpad](https://github.com/roshaan-akther/webpad): Minimalist notepad Chrome extension using IndexedDB, available on the [Chrome Web Store](https://chromewebstore.google.com/detail/webpad/beefbdgadejpnodjpachicanbnfhhepj). GPL 3.0.
+- [PurchAI](https://github.com/roshaan-akther/PurchAI): Agentic commerce application in TypeScript. University team project led by Roshaan Akther, using a Recommendation and Search ReRanker ML architecture.
+- **Quaxar:** Early Go blockchain prototype built before openvoidnet, in which one Layer 1 coin can be divided into many Layer 2 coins and one Layer 2 coin into many Layer 3 coins, each value tied to the main coin.
+- University team projects, most led by Roshaan Akther: [zero_trace](https://github.com/roshaan-akther/zero_trace), [careconn](https://github.com/roshaan-akther/careconn), [stylehub-uiux](https://github.com/roshaan-akther/stylehub-uiux), [cafulon-dbms-icst](https://github.com/roshaan-akther/cafulon-dbms-icst), and the [Student Scholarship Predictor](https://huggingface.co/spaces/RoshaanAkther/icst_assign01) Hugging Face Space.
+
+## Education
+
+- **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
+- **National School, Sammanthurai, GCE A/L 2021 to 2023:** 3S in all three subjects. Engineering Technology and General Studies, with practical study of electronics, mechanicals, and languages.
+
+## Skills
+
+- Backend and APIs: Go, TypeScript, Python, JSON-RPC, API Gateway, OAuth 2.0, MCP.
+- AI and developer tools: LLM APIs, CLI tools, OpenAI-compatible endpoints.
+- Web: JavaScript, React, HTML, Chrome extensions, IndexedDB.
+- Engineering: system architecture, systems engineering, root cause analysis, team project leadership.
+
+## Writing
+
+- [The .com and .ai Booms: A New Era, or the Same Old Story?](https://medium.com/@roshaanakther.nrf/the-com-and-ai-booms-a-new-era-or-the-same-old-story-98433c69a629) (Medium, Oct 24, 2025)
+- [What Voidnet Is, and Why We Are Building It](https://openvoidnet.com/newsroom/what-is-voidnet) (Newsroom, Aug 8, 2026)
+- [Who Are Publishers and Buyers in Voidnet](https://openvoidnet.com/newsroom/who-are-publishers-and-buyers) (Newsroom, Oct 14, 2026)
+- [Why openvoidnet: What It Is and Why We Are Building It](https://openvoidnet.com/newsroom/what-is-openvoidnet) (Newsroom, Oct 18, 2026)
+
+## This repository
+
+No build step. Open `index.html` in a browser, or serve the folder locally:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
-
-Keep `index.html` and `roshaan_akther_headshot.jpg` together in the same folder. The photo is linked by filename, so moving only the HTML file will break the image.
-
-## Files
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | The whole page: content, styles, and the two small scripts (scroll nav, photo lightbox) |
-| `roshaan_akther_headshot.jpg` | Profile photo, shown in the hero and enlarged in the lightbox |
-
-## What is on the page
-
-- **Hero bento grid:** name, target roles, based/availability list, intro, photo, Email/LinkedIn/GitHub buttons, and Availability, Preferred countries, and Visa cells.
-- **Skills:** Backend and APIs, AI and developer tools, Web, Engineering.
-- **Experience:** openvoidnet LLC (Voidnet and VoidAI), and SN Constructions (IT Technician, Aug to Nov 2026).
-- **Selected Work:** voidnet-cli, webpad, PurchAI, Quaxar (prototype), then university projects led by Roshaan Akther, including PurchAI and careconn.
-- **Education:** ICST University Park (HND in IT, Feb 2025 to Dec 2026) and National School, Sammanthurai (GCE A/L, 2021 to 2023).
-- **Writing:** Medium and openvoidnet Newsroom essays.
-- **Contact:** personal email, LinkedIn, and GitHub only, by design.
-
-## Design notes
-
-- Inter font from Google Fonts, with system sans fallbacks when offline.
-- White background, soft blue accents, blue underlined links, monochrome icons.
-- Sticky navigation that reserves space at the top of the page, transparent at rest, with a blurred background, border, and shadow after scrolling on desktop. On mobile it is a centred bar without Education and Writing links, and the name is centred above a full-width photo.
-- Clicking the photo opens a minimal lightbox. Close with the × button, a click outside the photo, or the Escape key.
-- Mobile layout is fully reworked under 760px and 480px breakpoints. Desktop layout is unchanged by those rules.
-- Written in first person. `openvoidnet` is always styled in lowercase. No em dashes.
-
-## Editing
-
-- Text, links, and styles are all in `index.html`. Search for the heading you want to change.
-- To change the photo, replace `roshaan_akther_headshot.jpg` in the same folder. The page references it by filename in the hero and the lightbox.
-- To add a CV download button, drop the PDF in this folder and link it from the hero buttons or the Contact panel.
-- Keep facts verifiable. Do not add metrics, dates, or claims that are not sourced.
+Keep `index.html` and `roshaan_akther_headshot.jpg` in the same folder. The photo is linked by filename in the hero and in the lightbox.
 
 ## Contact
 
