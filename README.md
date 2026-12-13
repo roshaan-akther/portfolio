@@ -98,6 +98,16 @@ To preview locally, open `index.html` in a browser, or serve the folder:
 python3 -m http.server 8000
 ```
 
+The CV is generated from `cv/cv.html`; rebuild it after editing the source:
+
+```bash
+cd cv
+google-chrome --headless=new --no-pdf-header-footer \
+  --print-to-pdf=../roshaan_akther_cv.pdf cv.html
+```
+
+It is a single A4 page at 12 mm / 17 mm margins, and it overflows to a second page if more than about three lines are added.
+
 Keep these files together in the repository root:
 
 | File | Used for |
@@ -107,6 +117,8 @@ Keep these files together in the repository root:
 | `roshaan_akther_headshot.webp` | Hero photo, 600 px (default `srcset` candidate) |
 | `roshaan_akther_headshot-300.webp` | Hero photo, 300 px (narrow screens) |
 | `roshaan_akther_cv.pdf` | "Download CV" button |
+| `cv/cv.html` | Source for `roshaan_akther_cv.pdf` (A4, one page, print styles) |
+| `cv/photo.jpg`, `cv/fonts/*.woff2` | Assets the CV source uses: headshot at print size and self-hosted Inter |
 | `og-image.jpg` | 1200x630 social card for LinkedIn, X, and Slack previews |
 | `favicon.svg` | Browser tab icon |
 | `apple-touch-icon.png` | 180x180 home-screen icon |
