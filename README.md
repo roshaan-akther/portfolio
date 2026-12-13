@@ -57,6 +57,16 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 - **Quaxar:** Early Go blockchain prototype built before openvoidnet, in which one Layer 1 coin can be divided into many Layer 2 coins and one Layer 2 coin into many Layer 3 coins, each value tied to the main coin.
 - University team projects, most led by Roshaan Akther: [zero_trace](https://github.com/roshaan-akther/zero_trace), [careconn](https://github.com/roshaan-akther/careconn), [stylehub-uiux](https://github.com/roshaan-akther/stylehub-uiux), [cafulon-dbms-icst](https://github.com/roshaan-akther/cafulon-dbms-icst), and the [Student Scholarship Predictor](https://huggingface.co/spaces/RoshaanAkther/icst_assign01) Hugging Face Space.
 
+## Hackathon participations
+
+- **Red Cypher 3.0:** Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed, with the final round on 27 September 2026.
+- **Capture the Throne 2026:** Inter-university CTF by NSBM's Circle of Cloud and Cyber Innovations, held on 14 July 2026 with 24 teams from across Sri Lanka.
+- **Hacktitude 2025:** ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.
+- **OmniCTF 2026:** Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026.
+- **Athena CTF 2026:** 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams.
+- **Animus 1.0:** Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. Placed 6th.
+- **AgenTrix 2026:** 12-hour agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. Placed 4th.
+
 ## Education
 
 - **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
