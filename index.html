@@ -530,6 +530,19 @@
       .btn { flex-basis: 100%; }
     }
 
+    @media (min-width: 761px) {
+      #site-nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      #site-nav a { margin-right: 0; }
+      .hero .buttons .btn {
+        flex: 1 1 0;
+        justify-content: center;
+      }
+    }
+
     @media print {
       #site-nav, .skip-link { display: none; }
       .project, .skill-card, .contact-panel { background: #ffffff; }
