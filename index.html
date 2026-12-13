@@ -6,12 +6,13 @@
   <meta name="description" content="I am a systems engineer in Sammanthurai, Sri Lanka. I founded openvoidnet LLC, the company behind Voidnet and VoidAI.">
   <title>NM. Roshaan Akther | Systems Engineer</title>
 
-  <!-- Absolute URLs: change SITE_URL if the portfolio moves off GitHub Pages. -->
+  <!-- Absolute URLs: update if the site moves off roshaanakther.vercel.app. -->
   <link rel="canonical" href="https://roshaanakther.vercel.app/">
   <meta name="theme-color" content="#2b6cb0">
   <meta name="color-scheme" content="light">
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="64x64">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <meta property="og:type" content="profile">
@@ -39,62 +40,99 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="roshaan_akther_headshot.webp" imagesrcset="roshaan_akther_headshot-300.webp 300w, roshaan_akther_headshot.webp 600w" imagesizes="(max-width: 760px) 300px, 240px" type="image/webp">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "NM. Roshaan Akther",
-    "alternateName": "Roshaan Akther",
-    "jobTitle": "Systems Engineer",
-    "description": "Sri Lankan systems engineer and founder of openvoidnet LLC, the company behind Voidnet and VoidAI.",
-    "url": "https://roshaanakther.vercel.app/",
-    "email": "roshaanakther.nrf@gmail.com",
-    "image": "https://roshaanakther.vercel.app/roshaan_akther_headshot.jpg",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Sammanthurai",
-      "addressCountry": "LK"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "#roshaan",
+      "name": "NM. Roshaan Akther",
+      "alternateName": "Roshaan Akther",
+      "jobTitle": "Systems Engineer",
+      "description": "Sri Lankan systems engineer and founder of openvoidnet LLC, the company behind Voidnet and VoidAI.",
+      "url": "https://roshaanakther.vercel.app/",
+      "email": "roshaanakther.nrf@gmail.com",
+      "image": "https://roshaanakther.vercel.app/roshaan_akther_headshot.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sammanthurai",
+        "addressCountry": "LK"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Sri Lanka"
+      },
+      "knowsLanguage": [
+        {
+          "@type": "Language",
+          "name": "Tamil"
+        },
+        {
+          "@type": "Language",
+          "name": "English"
+        },
+        {
+          "@type": "Language",
+          "name": "Sinhala"
+        }
+      ],
+      "alumniOf": [
+        {
+          "@type": "Organization",
+          "name": "ICST University Park"
+        },
+        {
+          "@type": "Organization",
+          "name": "National School, Sammanthurai"
+        }
+      ],
+      "knowsAbout": [
+        "Systems Engineering",
+        "System Architecture",
+        "Model Context Protocol",
+        "API gateways",
+        "OAuth 2.0",
+        "LLM APIs",
+        "Go",
+        "TypeScript",
+        "Python",
+        "RAG",
+        "Next.js",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Vercel",
+        "Linux",
+        "OIDC"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/roshaanakther",
+        "https://github.com/roshaan-akther",
+        "https://x.com/Roshaanakther",
+        "https://www.instagram.com/roshaanakther",
+        "https://www.facebook.com/roshaanakther",
+        "https://medium.com/@roshaanakther.nrf",
+        "https://dev.to/roshaanakther",
+        "https://huggingface.co/RoshaanAkther",
+        "https://peerlist.io/roshaanakther",
+        "https://orcid.org/0009-0008-7913-0866"
+      ]
     },
-    "nationality": { "@type": "Country", "name": "Sri Lanka" },
-    "knowsLanguage": [
-      { "@type": "Language", "name": "Tamil" },
-      { "@type": "Language", "name": "English" },
-      { "@type": "Language", "name": "Sinhala" }
-    ],
-    "alumniOf": [
-      { "@type": "Organization", "name": "ICST University Park" },
-      { "@type": "Organization", "name": "National School, Sammanthurai" }
-    ],
-    "worksFor": {
+    {
+      "@id": "#openvoidnet",
       "@type": "Organization",
       "name": "openvoidnet LLC",
       "url": "https://openvoidnet.com",
-      "founder": { "@type": "Person", "name": "NM. Roshaan Akther" },
-      "sameAs": ["https://github.com/openvoidnet"]
-    },
-    "knowsAbout": [
-      "Systems Engineering",
-      "System Architecture",
-      "Model Context Protocol",
-      "API Gateway",
-      "OAuth 2.0",
-      "LLM APIs",
-      "Go",
-      "TypeScript",
-      "Python"
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/in/roshaanakther",
-      "https://github.com/roshaan-akther",
-      "https://x.com/Roshaanakther",
-      "https://www.instagram.com/roshaanakther",
-      "https://www.facebook.com/roshaanakther",
-      "https://medium.com/@roshaanakther.nrf",
-      "https://dev.to/roshaanakther",
-      "https://huggingface.co/RoshaanAkther",
-      "https://peerlist.io/roshaanakther",
-      "https://orcid.org/0009-0008-7913-0866"
-    ]
-  }
+      "founder": {
+        "@id": "#roshaan"
+      },
+      "sameAs": [
+        "https://github.com/openvoidnet"
+      ]
+    }
+  ]
+}
   </script>
   <style>
     :root {
@@ -417,6 +455,7 @@
       padding: 1.25rem 1.4rem;
     }
     .skill-card p { margin: 0; }
+    .skill-card:last-child { grid-column: 1 / -1; }
 
     /* Experience */
     .job-head {
@@ -676,9 +715,9 @@
           <p>
             I am a systems engineer from Sammanthurai, Sri Lanka.
             I founded openvoidnet LLC, the company behind Voidnet and VoidAI.
-            I build Voidnet, where MCP tools, agents, and models are
-            published once and used by developers and consumers through
-            one key and one URL.
+            I built Voidnet, where MCP tools and OpenAI-compatible LLM
+            models are published once and used by developers, agents, and
+            consumers through one key and one URL.
           </p>
 
         </div>
@@ -717,17 +756,18 @@
         <div class="job">
           <div class="job-head">
             <h3>openvoidnet LLC: Voidnet and VoidAI</h3>
-            <span class="when">Jun 2026 to present</span>
+            <span class="when">Jun 2025 to Nov 2026</span>
           </div>
           <p class="meta-line">
-            I founded openvoidnet in June 2026. openvoidnet operates Voidnet
-            and VoidAI.
+            Founder and Engineer, full-time. I founded openvoidnet in June 2025.
+            It operates Voidnet and VoidAI.
             <a class="icon-link" href="https://openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>openvoidnet.com</span></a>
           </p>
           <ul>
-            <li>Voidnet is in public beta: one gateway that connects AI models, tools, and agents.</li>
-            <li>I designed and built the request path: credential checks, authorization, routing to the publisher, and usage metering.</li>
-            <li>I also wrote the Go CLI that publishers and buyers use to call the gateway (voidnet-cli).</li>
+            <li>Founded openvoidnet and shipped Voidnet in public beta: MCP tools and OpenAI-compatible LLM models published once, called through one URL and one key by developers and agents, and by consumers inside VoidAI, where the same apps also appear in Void Store.</li>
+            <li>Built the stateless MCP 2026-07-28 request path (no sessions or initialize handshake, so it scales horizontally): credential and purchase checks, fair per-app rate and meter limits on a rolling 30-day window, and routing that hides publisher URLs and buyer keys, so publishers only ever see their own publisher key.</li>
+            <li>Built the billing layer around it: prepaid wallet balances, per-request or per-token metering, an 80/20 publisher split locked per app, and weekly Stripe Connect payouts.</li>
+            <li>Implemented the identity layer: OAuth 2.0 client credentials, authorization code with PKCE and token refresh (RFC 8414 and RFC 9728 discovery, JWKS), plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys.</li>
           </ul>
         </div>
 
@@ -736,7 +776,7 @@
             <h3>SN Constructions (Pvt) Ltd: IT Technician</h3>
             <span class="when">Aug 2025 to Nov 2025</span>
           </div>
-          <p>I worked as an IT Technician at SN Constructions (Pvt) Ltd, before founding openvoidnet. My work covered compliance handling, scheduling and managing works, and project handling.</p>
+          <p>I worked as an IT Technician at SN Constructions (Pvt) Ltd, while founding openvoidnet. My work covered compliance documentation, work scheduling, and project coordination.</p>
         </div>
       </section>
 
@@ -779,8 +819,8 @@
             <h4><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>PurchAI</span></a></h4>
             <p class="meta-line">TypeScript · University team project, led by me</p>
             <p>
-              A simple application for agentic commerce. The backend uses a
-              Recommendation and Search ReRanker ML architecture.
+              An agentic commerce application with a recommendation and
+              search re-ranking backend.
             </p>
             <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
           </div>
@@ -841,19 +881,23 @@
         <div class="skills-grid">
           <div class="skill-card">
             <h3>Backend and APIs</h3>
-            <p>Go, TypeScript, Python, JSON-RPC, API Gateway, OAuth 2.0, MCP.</p>
+            <p>Go, TypeScript, Python, JSON-RPC, OAuth 2.0, OIDC, API gateways, MCP.</p>
           </div>
           <div class="skill-card">
             <h3>AI and developer tools</h3>
-            <p>LLM APIs, CLI tools, OpenAI-compatible endpoints.</p>
+            <p>LLM APIs, OpenAI-compatible endpoints, RAG, CLI tooling.</p>
           </div>
           <div class="skill-card">
             <h3>Web</h3>
-            <p>JavaScript, React, HTML, Chrome extensions, IndexedDB.</p>
+            <p>React, Next.js, JavaScript, HTML and CSS, Chrome extensions, IndexedDB.</p>
           </div>
           <div class="skill-card">
             <h3>Engineering</h3>
-            <p>System architecture, systems engineering, root cause analysis, team project leadership.</p>
+            <p>System architecture, multi-tenancy, product design, root cause analysis, technical leadership.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Infrastructure</h3>
+            <p>PostgreSQL, Docker, AWS, Vercel, Linux.</p>
           </div>
         </div>
       </section>
@@ -862,13 +906,13 @@
         <h2>Hackathon Participations</h2>
         <p>I participated in all of these as part of a team.</p>
         <ul>
-          <li><strong><a href="https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/">Red Cypher 3.0</a>:</strong> Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed, with the final round on 27 September 2026.</li>
+          <li><strong><a href="https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/">Red Cypher 3.0</a>:</strong> Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed. I was a finalist at the final round on 27 September 2026.</li>
           <li><strong><a href="https://nsbm.ac.lk/nsbms-circle-of-cloud-cyber-innovations-successfully-concludes-capture-the-throne-2026">Capture the Throne 2026</a>:</strong> Inter-university CTF by NSBM's Circle of Cloud and Cyber Innovations, held on 14 July 2026 with 24 teams from across Sri Lanka.</li>
           <li><strong><a href="https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz">Hacktitude 2025</a>:</strong> ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.</li>
           <li><strong><a href="https://omnictf.com/">OmniCTF 2026</a>:</strong> Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026.</li>
           <li><strong><a href="https://athena-ctf.com/events/athena-ctf-2026">Athena CTF 2026</a>:</strong> 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams.</li>
           <li><strong><a href="https://animus-ctf.com/">Animus 1.0</a>:</strong> Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. I placed 6th.</li>
-          <li><strong><a href="https://www.eng.ruh.ac.lk/agentrix-2026-comes-launches-an-inter-university-platform-for-agentic-ai-innovation/">AgenTrix 2026</a>:</strong> 12-hour agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. I placed 4th.</li>
+          <li><strong><a href="https://www.eng.ruh.ac.lk/agentrix-2026-comes-launches-an-inter-university-platform-for-agentic-ai-innovation/">AgenTrix 2026</a>:</strong> 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. I placed 4th.</li>
         </ul>
       </section>
 
@@ -877,7 +921,7 @@
 
         <div class="edu">
           <h3>ICST University Park</h3>
-          <span class="when">Feb 2025 to present (expected Dec 2026)</span>
+          <span class="when">Feb 2025 to Dec 2026 (expected)</span>
           <p>Higher National Diploma in Information Technology.</p>
         </div>
 
@@ -887,7 +931,7 @@
           <p>Three S grades in the Engineering Technology stream, including General Studies. My coursework covered electronics, mechanical technology, and languages.</p>
         </div>
 
-        <p>I speak Tamil (native), English (near fluent), and some Sinhala.</p>
+        <p>I speak Tamil (native), English (near fluent), and Sinhala (basic).</p>
       </section>
 
       <section id="writing">
@@ -897,13 +941,14 @@
           <li><a class="icon-link" href="https://openvoidnet.com/newsroom/what-is-voidnet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>What Voidnet Is, and Why We Are Building It</span></a> (Newsroom, Aug 8, 2026)</li>
           <li><a class="icon-link" href="https://openvoidnet.com/newsroom/who-are-publishers-and-buyers"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Who Are Publishers and Buyers in Voidnet</span></a> (Newsroom, Oct 14, 2026)</li>
           <li><a class="icon-link" href="https://openvoidnet.com/newsroom/what-is-openvoidnet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Why openvoidnet: What It Is and Why We Are Building It</span></a> (Newsroom, Oct 18, 2026)</li>
+          <li><a class="icon-link" href="https://openvoidnet.com/newsroom/call-time-identity"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Apps Can Now Identify the Buyer Behind a Call</span></a> (Newsroom, Nov 21, 2026)</li>
         </ul>
       </section>
 
       <section id="contact">
         <div class="contact-panel">
           <h2>Contact</h2>
-          <p>Open to full-time AI Engineer, Systems Engineer, and Product Development roles.</p>
+          <p>Open to full-time AI Engineering, Systems Engineering, and Product Development roles.</p>
           <div class="buttons">
             <a class="btn" href="mailto:roshaanakther.nrf@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>roshaanakther.nrf@gmail.com</span></a>
             <a class="btn btn-secondary" href="https://www.linkedin.com/in/roshaanakther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>
