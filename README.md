@@ -59,6 +59,8 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 
 ## Hackathon participations
 
+All of these were team-based participations.
+
 - **[Red Cypher 3.0](https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/):** Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed, with the final round on 27 September 2026.
 - **Capture the Throne 2026:** Inter-university CTF by NSBM's Circle of Cloud and Cyber Innovations, held on 14 July 2026 with 24 teams from across Sri Lanka.
 - **[Hacktitude 2025](https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz):** ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.
