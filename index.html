@@ -5,9 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="I am a systems engineer in Sammanthurai, Sri Lanka. I founded openvoidnet LLC, the company behind Voidnet and VoidAI.">
   <title>NM. Roshaan Akther | Systems Engineer</title>
+
+  <!-- Absolute URLs: change SITE_URL if the portfolio moves off GitHub Pages. -->
+  <link rel="canonical" href="https://roshaan-akther.github.io/portfolio/">
+  <meta name="theme-color" content="#2b6cb0">
+  <meta name="color-scheme" content="light">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="NM. Roshaan Akther">
+  <meta property="og:title" content="NM. Roshaan Akther | Systems Engineer">
+  <meta property="og:description" content="Systems engineer in Sammanthurai, Sri Lanka. Founder of openvoidnet LLC, the company behind Voidnet and VoidAI. Open to full-time AI Engineering, Systems Engineering, and Product Development roles.">
+  <meta property="og:url" content="https://roshaan-akther.github.io/portfolio/">
+  <meta property="og:image" content="https://roshaan-akther.github.io/portfolio/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portrait of NM. Roshaan Akther, systems engineer and founder of openvoidnet LLC">
+  <meta property="og:locale" content="en_US">
+  <meta property="profile:first_name" content="Roshaan">
+  <meta property="profile:last_name" content="Akther">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NM. Roshaan Akther | Systems Engineer">
+  <meta name="twitter:description" content="Systems engineer in Sammanthurai, Sri Lanka. Founder of openvoidnet LLC, the company behind Voidnet and VoidAI.">
+  <meta name="twitter:image" content="https://roshaan-akther.github.io/portfolio/og-image.jpg">
+  <meta name="twitter:image:alt" content="Portrait of NM. Roshaan Akther, systems engineer and founder of openvoidnet LLC">
+  <meta name="twitter:creator" content="@Roshaanakther">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="roshaan_akther_headshot.webp" imagesrcset="roshaan_akther_headshot-300.webp 300w, roshaan_akther_headshot.webp 600w" imagesizes="(max-width: 760px) 300px, 240px" type="image/webp">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -16,8 +46,9 @@
     "alternateName": "Roshaan Akther",
     "jobTitle": "Systems Engineer",
     "description": "Sri Lankan systems engineer and founder of openvoidnet LLC, the company behind Voidnet and VoidAI.",
-    "email": "mailto:roshaanakther.nrf@gmail.com",
-    "image": "roshaan_akther_headshot.jpg",
+    "url": "https://roshaan-akther.github.io/portfolio/",
+    "email": "roshaanakther.nrf@gmail.com",
+    "image": "https://roshaan-akther.github.io/portfolio/roshaan_akther_headshot.jpg",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Sammanthurai",
@@ -36,7 +67,9 @@
     "worksFor": {
       "@type": "Organization",
       "name": "openvoidnet LLC",
-      "url": "https://openvoidnet.com"
+      "url": "https://openvoidnet.com",
+      "founder": { "@type": "Person", "name": "NM. Roshaan Akther" },
+      "sameAs": ["https://github.com/openvoidnet"]
     },
     "knowsAbout": [
       "Systems Engineering",
@@ -136,6 +169,18 @@
     }
     .skip-link:focus { left: 1rem; top: 1rem; }
 
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
     .page {
       max-width: 840px;
       margin: 0 auto;
@@ -168,6 +213,11 @@
     }
     #site-nav a { margin-right: 1.25rem; }
     #site-nav a:last-child { margin-right: 0; }
+    #site-nav a[aria-current="true"] {
+      color: var(--ink);
+      text-decoration-thickness: 2px;
+      font-weight: 600;
+    }
 
     /* Hero */
     .hero {
@@ -206,7 +256,14 @@
       object-position: center top;
       border-radius: 14px;
     }
+    .photo-button picture {
+      display: block;
+      height: 100%;
+    }
     .photo-button {
+      display: block;
+      width: 100%;
+      height: 240px;
       padding: 0;
       border: none;
       background: none;
@@ -215,18 +272,27 @@
     .hero p { text-wrap: pretty; }
     .bento-photo {
       grid-area: photo;
-      width: 100%;
-      height: 240px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
       align-self: start;
-      border-radius: 14px;
     }
+    .btn-cv { justify-content: center; }
     .hero .buttons { grid-area: buttons; margin-top: 0; }
     .bento-cell {
       background: var(--panel);
       border-radius: 14px;
       padding: 1.5rem;
     }
-    .bento-cell h3 { margin-top: 0; }
+    .bento-cell h3, .bento-title { margin-top: 0; }
+    .bento-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 0.35rem;
+      padding: 0;
+      border-bottom: 0;
+      letter-spacing: 0;
+    }
     .bento-cell p:last-child { margin-bottom: 0; }
     .bento-intro { grid-area: intro; background: transparent; }
     .bento-avail { grid-area: avail; align-self: start; }
@@ -246,28 +312,28 @@
       padding: 0.55rem 1.15rem;
       border-radius: 999px;
       background: transparent;
-      border: 1px solid #b9d2ee;
+      border: 1px solid transparent;
       color: var(--blue);
       font-weight: 700;
       text-decoration: none;
     }
     .btn:hover {
       background: transparent;
-      border-color: var(--blue);
+      border-color: #b9d2ee;
       color: var(--blue-dark);
       text-decoration: none;
     }
     .btn .icon { color: var(--blue); }
     .btn-secondary {
       background: transparent;
-      border: 1px solid #b9d2ee;
+      border: 1px solid transparent;
       color: var(--blue);
       font-size: 0.92rem;
       padding: 0.55rem 1.05rem;
     }
     .btn-secondary:hover {
       background: transparent;
-      border-color: var(--blue);
+      border-color: #b9d2ee;
       color: var(--blue-dark);
     }
     .btn-secondary .icon {
@@ -275,6 +341,30 @@
       height: 0.95rem;
       color: var(--blue);
     }
+    /* In-page jump: quieter than the contact buttons it sits next to. */
+    .btn-ghost {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn-ghost:hover {
+      border-color: transparent;
+      color: var(--blue);
+    }
+
+    /* One focus treatment for every control, not just anchors. */
+    .btn:focus-visible,
+    .photo-button:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
+      border-radius: 999px;
+    }
+    .photo-button:focus-visible { border-radius: 14px; }
+    .lightbox-close:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 2px;
+    }
+    main:focus { outline: none; }
 
     /* Sections */
     section { padding-top: 0.5rem; }
@@ -322,6 +412,7 @@
     }
     .skill-card {
       background: transparent;
+      border: 1px solid var(--line);
       border-radius: 10px;
       padding: 1.25rem 1.4rem;
     }
@@ -353,19 +444,30 @@
     }
     .project {
       background: transparent;
+      border: 1px solid var(--line);
       border-radius: 10px;
       padding: 1.4rem;
     }
-    .project h3 a {
+    .project h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 0.35rem;
+    }
+    .project h4 a {
       color: var(--blue-dark);
       text-decoration: underline;
       text-underline-offset: 3px;
       text-decoration-thickness: 1px;
     }
-    .project h3 a:hover {
+    .project h4 a:hover {
       color: var(--blue);
       text-decoration-thickness: 2px;
     }
+    /* Grouping headings inside Selected Work */
+    .group-title { margin: 2rem 0 0.5rem; }
+    .group-title:first-of-type { margin-top: 1rem; }
+    .group-note { color: var(--muted); margin: 0 0 1rem; }
+    .projects-grid + .group-title { margin-top: 2.5rem; }
     .project .meta-line {
       color: var(--blue);
       font-size: 0.95rem;
@@ -488,13 +590,10 @@
       }
       #site-nav::-webkit-scrollbar { display: none; }
       #site-nav a { margin-right: 0.9rem; }
-      #site-nav a[href="#education"],
-      #site-nav a[href="#writing"],
-      #site-nav a[href="#participations"] { display: none !important; }
 
       .hero {
         grid-template-columns: 1fr;
-        grid-template-areas: "title" "photo" "role" "list" "copy" "buttons" "avail" "pref" "visa";
+        grid-template-areas: "title" "role" "photo" "copy" "buttons" "avail" "pref" "visa";
         gap: 0.85rem;
         padding: 1.25rem 0 2rem;
       }
@@ -502,11 +601,11 @@
       .bento-intro { display: contents; }
       .hero h1 { grid-area: title; }
       .role-line { grid-area: role; }
-      .bento-intro > ul { grid-area: list; }
       .bento-intro > p:last-of-type { grid-area: copy; }
-      .bento-photo { width: 100%; height: 300px; min-height: 0; }
+      .bento-photo { width: 100%; }
+      .photo-button { height: 300px; }
       h1 { font-size: 1.9rem; text-align: center; }
-      .hero ul { padding-left: 1.25rem; }
+      .role-line { text-align: center; }
 
       .buttons { gap: 0.6rem; }
       .btn { flex: 1 1 42%; justify-content: center; }
@@ -544,8 +643,14 @@
     }
 
     @media print {
-      #site-nav, .skip-link { display: none; }
-      .project, .skill-card, .contact-panel { background: #ffffff; }
+      #site-nav, .skip-link, .lightbox { display: none; }
+      .project, .skill-card, .contact-panel { background: #ffffff; border-color: #cccccc; }
+      a[href^="http"]:not(.btn)::after {
+        content: " (" attr(href) ")";
+        font-size: 0.82em;
+        word-break: break-all;
+      }
+      .hero { break-inside: avoid; }
     }
   </style>
 </head>
@@ -554,25 +659,20 @@
 
   <div class="page" id="top">
     <nav id="site-nav" aria-label="Page sections">
-      <a href="#skills">Skills</a>
       <a href="#work">Experience</a>
-      <a href="#participations">Participations</a>
       <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#participations">Participations</a>
       <a href="#education">Education</a>
       <a href="#writing">Writing</a>
       <a href="#contact">Contact</a>
     </nav>
-    <main id="main">
+    <main id="main" tabindex="-1">
 
       <div class="hero">
         <div class="bento-cell bento-intro">
           <h1>NM. Roshaan Akther</h1>
-          <p class="role-line">AI Engineer · Systems Engineer · Product Development</p>
-          <ul>
-            <li>Based in Sammanthurai, Sri Lanka</li>
-            <li>Open to full-time roles worldwide</li>
-            <li>Onsite preferred</li>
-          </ul>
+          <p class="role-line">Systems Engineer · Founder, openvoidnet LLC</p>
           <p>
             I am a systems engineer from Sammanthurai, Sri Lanka.
             I founded openvoidnet LLC, the company behind Voidnet and VoidAI.
@@ -582,28 +682,159 @@
           </p>
 
         </div>
-        <button type="button" class="photo-button bento-photo" aria-label="View larger photo of NM. Roshaan Akther">
-          <img class="photo" src="roshaan_akther_headshot.jpg" alt="" width="300" height="300">
-        </button>
+        <div class="bento-photo">
+          <button type="button" class="photo-button" aria-label="View a larger photo of NM. Roshaan Akther">
+            <picture>
+              <source type="image/webp" srcset="roshaan_akther_headshot-300.webp 300w, roshaan_akther_headshot.webp 600w" sizes="(max-width: 760px) 300px, 240px">
+              <img class="photo" src="roshaan_akther_headshot.jpg" alt="" width="300" height="300" fetchpriority="high">
+            </picture>
+          </button>
+          <a class="btn btn-cv" href="roshaan_akther_cv.pdf" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download CV</span></a>
+        </div>
         <div class="bento-cell bento-avail">
-          <h3>Availability</h3>
+          <h2 class="bento-title">Availability</h2>
           <p>Open to full-time work in any country, onsite preferred, remote considered.</p>
         </div>
         <div class="bento-cell bento-pref">
-          <h3>Preferred countries</h3>
+          <h2 class="bento-title">Preferred countries</h2>
           <p>UAE, Australia, United States.</p>
         </div>
         <div class="bento-cell bento-visa">
-          <h3>Visa</h3>
+          <h2 class="bento-title">Visa</h2>
           <p>Can obtain a UAE visa. Sponsorship required for other countries.</p>
         </div>
-      <div class="buttons">
-        <a class="btn" href="mailto:roshaanakther.nrf@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email me</span></a>
-        <a class="btn btn-secondary" href="https://www.linkedin.com/in/roshaanakther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>
-        <a class="btn btn-secondary" href="https://github.com/roshaan-akther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
-        <a class="btn btn-secondary" href="#projects"><span>See selected work</span></a>
+        <div class="buttons">
+          <a class="btn" href="mailto:roshaanakther.nrf@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email me</span></a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/roshaanakther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>
+          <a class="btn btn-secondary" href="https://github.com/roshaan-akther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+          <a class="btn btn-ghost" href="#projects"><span>See selected work</span></a>
+        </div>
       </div>
-      </div>
+
+      <section id="work">
+        <h2>Experience</h2>
+
+        <div class="job">
+          <div class="job-head">
+            <h3>openvoidnet LLC: Voidnet and VoidAI</h3>
+            <span class="when">Jun 2026 to present</span>
+          </div>
+          <p class="meta-line">
+            I founded openvoidnet in June 2026. openvoidnet operates Voidnet
+            and VoidAI.
+            <a class="icon-link" href="https://openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>openvoidnet.com</span></a>
+          </p>
+          <ul>
+            <li>Voidnet is in public beta: one gateway that connects AI models, tools, and agents.</li>
+            <li>I designed and built the request path: credential checks, authorization, routing to the publisher, and usage metering.</li>
+            <li>I also wrote the Go CLI that publishers and buyers use to call the gateway (voidnet-cli).</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-head">
+            <h3>SN Constructions (Pvt) Ltd: IT Technician</h3>
+            <span class="when">Aug 2025 to Nov 2025</span>
+          </div>
+          <p>I worked as an IT Technician at SN Constructions (Pvt) Ltd, before founding openvoidnet. My work covered compliance handling, scheduling and managing works, and project handling.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Work</h2>
+        <h3 class="group-title">Independent projects</h3>
+        <div class="projects-grid">
+
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/openvoidnet/voidnet-cli"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>voidnet-cli</span></a></h4>
+            <p class="meta-line">Go · Apache 2.0 · openvoidnet</p>
+            <p>
+              I built this command-line client for Voidnet. Browser PKCE login, publisher
+              commands, buyer calls, and dry runs. It covers MCP tools, OAuth
+              token creation, JWKS, RFC 8414 metadata, RFC 9728 metadata,
+              LLM chat completions, and model listing. It is a single binary
+              with no runtime dependencies, and it supports request schemas
+              and pretty, JSON, YAML, table, and TOON output for people and
+              AI agents.
+            </p>
+            <p class="links"><a class="icon-link" href="https://github.com/openvoidnet/voidnet-cli"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
+          </div>
+
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/roshaan-akther/webpad"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>webpad</span></a></h4>
+            <p class="meta-line">JavaScript · GPL 3.0 · Personal project</p>
+            <p>
+              I built this minimalist notepad Chrome extension. Notes are stored in
+              IndexedDB. Users create, open, save, rename, and download
+              files from a sidebar. It runs in Chrome 88+, Edge, and other
+              Chromium browsers.
+            </p>
+            <p class="links">
+              <a class="icon-link" href="https://github.com/roshaan-akther/webpad"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+              <a class="icon-link" href="https://chromewebstore.google.com/detail/webpad/beefbdgadejpnodjpachicanbnfhhepj"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Chrome Web Store</span></a>
+            </p>
+          </div>
+
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>PurchAI</span></a></h4>
+            <p class="meta-line">TypeScript · University team project, led by me</p>
+            <p>
+              A simple application for agentic commerce. The backend uses a
+              Recommendation and Search ReRanker ML architecture.
+            </p>
+            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
+          </div>
+
+          <div class="project">
+            <h4>Quaxar</h4>
+            <p class="meta-line">Go · Blockchain · Prototype</p>
+            <p>
+              An early blockchain prototype I built before founding
+              openvoidnet. One Layer 1 coin can be divided into many Layer 2
+              coins, and one Layer 2 coin into many Layer 3 coins. Each
+              coin's value is tied to the value of the main coin.
+            </p>
+          </div>
+
+        </div>
+
+        <h3 class="group-title">University projects</h3>
+        <p class="group-note">All of these are university team projects.</p>
+
+        <div class="projects-grid">
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/roshaan-akther/zero_trace"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>zero_trace</span></a></h4>
+            <p class="meta-line">TypeScript · University group project</p>
+            <p>Real-time transport platform with live ETAs, fares, and AI trip planning.</p>
+            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/zero_trace"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
+          </div>
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/roshaan-akther/careconn"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>careconn</span></a></h4>
+            <p class="meta-line">HTML · University team project, led by me</p>
+            <p>I led a platform connecting people needing everyday help with nearby volunteers.</p>
+            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/careconn"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
+          </div>
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/roshaan-akther/stylehub-uiux"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>stylehub-uiux</span></a></h4>
+            <p class="meta-line">PHP · University project</p>
+            <p>I led a fashion e-commerce store with cart, checkout, and admin panel.</p>
+            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/stylehub-uiux"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
+          </div>
+          <div class="project">
+            <h4><a class="icon-link" href="https://github.com/roshaan-akther/cafulon-dbms-icst"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>cafulon-dbms-icst</span></a></h4>
+            <p class="meta-line">HTML · University DBMS project</p>
+            <p>Restaurant management system with normalized MySQL database and Flask web app.</p>
+            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/cafulon-dbms-icst"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
+          </div>
+          <div class="project">
+            <h4><a class="icon-link" href="https://huggingface.co/spaces/RoshaanAkther/icst_assign01"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.4 10h.01M15.6 10h.01" stroke-width="2.8"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/></svg><span>Student Scholarship Predictor</span></a></h4>
+            <p class="meta-line">Hugging Face Space · University project</p>
+            <p>A student scholarship predictor built as a university project.</p>
+            <p class="links"><a class="icon-link" href="https://huggingface.co/spaces/RoshaanAkther/icst_assign01"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.4 10h.01M15.6 10h.01" stroke-width="2.8"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/></svg><span>Hugging Face Space</span></a></p>
+          </div>
+        </div>
+
+      </section>
 
       <section id="skills">
         <h2>Skills</h2>
@@ -627,35 +858,6 @@
         </div>
       </section>
 
-      <section id="work">
-        <h2>Experience</h2>
-
-        <div class="job">
-          <div class="job-head">
-            <h3>openvoidnet LLC: Voidnet and VoidAI</h3>
-            <span class="when">Jun 2026 to present</span>
-          </div>
-          <p class="meta-line">
-            I founded openvoidnet in June 2026. openvoidnet operates Voidnet
-            and VoidAI.
-            <a class="icon-link" href="https://openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>openvoidnet.com</span></a>
-          </p>
-          <ul>
-            <li>Voidnet is in public beta. openvoidnet connects AI models, tools, and agents.</li>
-            <li>I built Voidnet to check credentials and access, route requests to the publisher, and count usage.</li>
-            <li>I run Voidnet in my spare time and am looking for a full-time position.</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <div class="job-head">
-            <h3>SN Constructions (Pvt) Ltd: IT Technician</h3>
-            <span class="when">Aug 2025 to Nov 2025</span>
-          </div>
-          <p>I worked as an IT Technician at SN Constructions (Pvt) Ltd, alongside openvoidnet. My work included compliance handling, scheduling and managing works, and project handling.</p>
-        </div>
-      </section>
-
       <section id="participations">
         <h2>Hackathon Participations</h2>
         <p>I participated in all of these as part of a team.</p>
@@ -670,114 +872,19 @@
         </ul>
       </section>
 
-      <section id="projects">
-        <h2>Selected Work</h2>
-        <div class="projects-grid">
-
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/openvoidnet/voidnet-cli"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>voidnet-cli</span></a></h3>
-            <p class="meta-line">Go · Apache 2.0 · openvoidnet</p>
-            <p>
-              I built this command-line client for Voidnet. Browser PKCE login, publisher
-              commands, buyer calls, and dry runs. It covers MCP tools, OAuth
-              token creation, JWKS, RFC 8414 metadata, RFC 9728 metadata,
-              LLM chat completions, and model listing. It is a single binary
-              with no runtime dependencies, and it supports request schemas
-              and pretty, JSON, YAML, table, and TOON output for people and
-              AI agents.
-            </p>
-            <p class="links"><a class="icon-link" href="https://github.com/openvoidnet/voidnet-cli"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
-          </div>
-
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/roshaan-akther/webpad"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>webpad</span></a></h3>
-            <p class="meta-line">JavaScript · GPL 3.0 · Personal project</p>
-            <p>
-              I built this minimalist notepad Chrome extension. Notes are stored in
-              IndexedDB. Users create, open, save, rename, and download
-              files from a sidebar. It runs in Chrome 88+, Edge, and other
-              Chromium browsers.
-            </p>
-            <p class="links">
-              <a class="icon-link" href="https://github.com/roshaan-akther/webpad"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
-              <a class="icon-link" href="https://chromewebstore.google.com/detail/webpad/beefbdgadejpnodjpachicanbnfhhepj"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Chrome Web Store</span></a>
-            </p>
-          </div>
-
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>PurchAI</span></a></h3>
-            <p class="meta-line">TypeScript · University team project, led by me</p>
-            <p>
-              A simple application for agentic commerce. The backend uses a
-              Recommendation and Search ReRanker ML architecture.
-            </p>
-            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
-          </div>
-
-          <div class="project">
-            <h3>Quaxar</h3>
-            <p class="meta-line">Go · Blockchain · Prototype</p>
-            <p>
-              An early blockchain prototype I built before founding
-              openvoidnet. One Layer 1 coin can be divided into many Layer 2
-              coins, and one Layer 2 coin into many Layer 3 coins. Each
-              coin's value is tied to the value of the main coin.
-            </p>
-          </div>
-
-        </div>
-
-        <h3>University projects</h3>
-        <p>All of these are university team projects.</p>
-
-        <div class="projects-grid">
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/roshaan-akther/zero_trace"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>zero_trace</span></a></h3>
-            <p class="meta-line">TypeScript · University group project</p>
-            <p>Real-time transport platform with live ETAs, fares, and AI trip planning.</p>
-            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/zero_trace"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
-          </div>
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/roshaan-akther/careconn"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>careconn</span></a></h3>
-            <p class="meta-line">HTML · University team project, led by me</p>
-            <p>I led a platform connecting people needing everyday help with nearby volunteers.</p>
-            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/careconn"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
-          </div>
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/roshaan-akther/stylehub-uiux"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>stylehub-uiux</span></a></h3>
-            <p class="meta-line">PHP · University project</p>
-            <p>I led a fashion e-commerce store with cart, checkout, and admin panel.</p>
-            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/stylehub-uiux"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
-          </div>
-          <div class="project">
-            <h3><a class="icon-link" href="https://github.com/roshaan-akther/cafulon-dbms-icst"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>cafulon-dbms-icst</span></a></h3>
-            <p class="meta-line">HTML · University DBMS project</p>
-            <p>Restaurant management system with normalized MySQL database and Flask web app.</p>
-            <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/cafulon-dbms-icst"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
-          </div>
-          <div class="project">
-            <h3><a class="icon-link" href="https://huggingface.co/spaces/RoshaanAkther/icst_assign01"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.4 10h.01M15.6 10h.01" stroke-width="2.8"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/></svg><span>Student Scholarship Predictor</span></a></h3>
-            <p class="meta-line">Hugging Face Space · University project</p>
-            <p>A student scholarship predictor built as a university project.</p>
-            <p class="links"><a class="icon-link" href="https://huggingface.co/spaces/RoshaanAkther/icst_assign01"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.4 10h.01M15.6 10h.01" stroke-width="2.8"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/></svg><span>Hugging Face Space</span></a></p>
-          </div>
-        </div>
-
-      </section>
-
       <section id="education">
         <h2>Education</h2>
 
         <div class="edu">
           <h3>ICST University Park</h3>
-          <span class="when">Feb 2025 to Dec 2026</span>
+          <span class="when">Feb 2025 to present (expected Dec 2026)</span>
           <p>Higher National Diploma in Information Technology.</p>
         </div>
 
         <div class="edu">
           <h3>National School, Sammanthurai</h3>
           <span class="when">GCE Advanced Level, 2021 to 2023</span>
-          <p>3S in all three subjects. Engineering Technology and General Studies. I studied and practised electronics, mechanicals, and languages.</p>
+          <p>Three S grades in the Engineering Technology stream, including General Studies. My coursework covered electronics, mechanical technology, and languages.</p>
         </div>
 
         <p>I speak Tamil (native), English (near fluent), and some Sinhala.</p>
@@ -812,9 +919,10 @@
     </footer>
   </div>
 
-  <div id="lightbox" class="lightbox" hidden>
-    <button type="button" class="lightbox-close" aria-label="Close">×</button>
-    <img src="roshaan_akther_headshot.jpg" alt="NM. Roshaan Akther">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <h2 id="lightbox-title" class="visually-hidden">Portrait of NM. Roshaan Akther</h2>
+    <button type="button" class="lightbox-close" aria-label="Close photo">×</button>
+    <img src="roshaan_akther_headshot.jpg" alt="Portrait of NM. Roshaan Akther" width="600" height="600">
   </div>
 
   <script>
@@ -825,23 +933,70 @@
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
 
+    /* Highlight the section you are reading. */
+    var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var sections = navLinks.map(function (link) {
+      return document.querySelector(link.getAttribute("href"));
+    });
+    if ("IntersectionObserver" in window) {
+      var visible = new Map();
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          visible.set(entry.target, entry.isIntersecting ? entry.intersectionRatio : 0);
+        });
+        var best = null;
+        var bestRatio = 0;
+        visible.forEach(function (ratio, section) {
+          if (ratio > bestRatio) { bestRatio = ratio; best = section; }
+        });
+        navLinks.forEach(function (link) {
+          var target = document.querySelector(link.getAttribute("href"));
+          if (best && target === best) {
+            link.setAttribute("aria-current", "true");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      }, { rootMargin: "-84px 0px -55% 0px", threshold: [0, 0.25, 0.5, 1] });
+      sections.forEach(function (section) {
+        if (section) { observer.observe(section); }
+      });
+    }
+
     var photoButton = document.querySelector(".photo-button");
     var lightbox = document.getElementById("lightbox");
     var closeButton = document.querySelector(".lightbox-close");
+    var page = document.getElementById("top");
+    var lastFocused = null;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
     function openLightbox() {
+      lastFocused = document.activeElement;
       lightbox.hidden = false;
       document.body.style.overflow = "hidden";
+      page.setAttribute("inert", "");
       requestAnimationFrame(function () {
         lightbox.classList.add("open");
       });
       closeButton.focus();
     }
+
     function closeLightbox() {
       lightbox.classList.remove("open");
       document.body.style.overflow = "";
-      lightbox.hidden = true;
-      photoButton.focus();
+      page.removeAttribute("inert");
+      var finish = function () {
+        lightbox.hidden = true;
+        lightbox.removeEventListener("transitionend", finish);
+      };
+      if (reduceMotion.matches) {
+        finish();
+      } else {
+        lightbox.addEventListener("transitionend", finish);
+        window.setTimeout(finish, 400);
+      }
+      var target = lastFocused && lastFocused !== document.body ? lastFocused : photoButton;
+      if (target && target.focus) { target.focus(); }
     }
 
     photoButton.addEventListener("click", openLightbox);
@@ -852,8 +1007,15 @@
       }
     });
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && !lightbox.hidden) {
+      if (lightbox.hidden) { return; }
+      if (event.key === "Escape") {
         closeLightbox();
+        return;
+      }
+      /* The dialog holds one control: keep Tab inside it. */
+      if (event.key === "Tab") {
+        event.preventDefault();
+        closeButton.focus();
       }
     });
   </script>

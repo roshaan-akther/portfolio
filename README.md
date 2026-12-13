@@ -46,8 +46,8 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 
 ## Experience
 
-- **openvoidnet LLC, Jun 2026 to present:** Founded the company. Built Voidnet to check credentials and access, route requests to publishers, and count usage. Runs Voidnet in spare time and is looking for a full-time position.
-- **SN Constructions (Pvt) Ltd, Aug 2025 to Nov 2025:** IT Technician, alongside openvoidnet. Responsibilities included compliance handling, scheduling and managing works, and project handling.
+- **openvoidnet LLC, Jun 2026 to present:** Founded the company. Designed and built the Voidnet request path: credential checks, authorization, routing to the publisher, and usage metering. Also wrote the Go CLI (voidnet-cli) that publishers and buyers use to call the gateway.
+- **SN Constructions (Pvt) Ltd, Aug 2025 to Nov 2025:** IT Technician, before founding openvoidnet. Responsibilities included compliance handling, scheduling and managing works, and project handling.
 
 ## Selected work
 
@@ -71,8 +71,8 @@ Each of these was a team participation.
 
 ## Education
 
-- **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
-- **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** 3S in all three subjects. Engineering Technology and General Studies, with practical study of electronics, mechanicals, and languages.
+- **ICST University Park, Feb 2025 to present (expected Dec 2026):** Higher National Diploma in Information Technology.
+- **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** Three S grades in the Engineering Technology stream, including General Studies. Coursework covered electronics, mechanical technology, and languages.
 
 ## Skills
 
@@ -96,7 +96,20 @@ No build step. Open `index.html` in a browser, or serve the folder locally:
 python3 -m http.server 8000
 ```
 
-Keep `index.html` and `roshaan_akther_headshot.jpg` in the same folder. The photo is linked by filename in the hero and in the lightbox.
+Keep these files together in the repository root:
+
+| File | Used for |
+| --- | --- |
+| `index.html` | The whole site: markup, styles, and script |
+| `roshaan_akther_headshot.jpg` | Hero photo, lightbox, and the `og:image` fallback |
+| `roshaan_akther_headshot.webp` | Hero photo, 600 px (default `srcset` candidate) |
+| `roshaan_akther_headshot-300.webp` | Hero photo, 300 px (narrow screens) |
+| `roshaan_akther_cv.pdf` | "Download CV" button |
+| `og-image.jpg` | 1200x630 social card for LinkedIn, X, and Slack previews |
+| `favicon.svg` | Browser tab icon |
+| `apple-touch-icon.png` | 180x180 home-screen icon |
+
+Social preview and canonical URLs are absolute and currently point at `https://roshaan-akther.github.io/portfolio/`. If the site moves to a custom domain, update the `<link rel="canonical">`, the `og:url`, `og:image`, `twitter:image` tags, and the `url` and `image` fields in the JSON-LD block.
 
 ## Contact
 
