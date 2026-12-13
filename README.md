@@ -47,7 +47,7 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 ## Experience
 
 - **openvoidnet LLC, Jun 2026 to present:** Founded the company. Built Voidnet to check credentials and access, route requests to publishers, and count usage. Runs Voidnet in spare time and is looking for a full-time position.
-- **SN Constructions, Aug 2025 to Nov 2025:** IT Technician, alongside openvoidnet. Responsibilities included compliance handling, scheduling and managing works, and project handling.
+- **SN Constructions (Pvt) Ltd, Aug 2025 to Nov 2025:** IT Technician, alongside openvoidnet. Responsibilities included compliance handling, scheduling and managing works, and project handling.
 
 ## Selected work
 
@@ -60,7 +60,7 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 ## Education
 
 - **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
-- **National School, Sammanthurai, GCE A/L 2021 to 2023:** 3S in all three subjects. Engineering Technology and General Studies, with practical study of electronics, mechanicals, and languages.
+- **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** 3S in all three subjects. Engineering Technology and General Studies, with practical study of electronics, mechanicals, and languages.
 
 ## Skills
 
