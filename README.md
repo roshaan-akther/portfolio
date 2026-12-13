@@ -59,9 +59,9 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 
 ## Hackathon participations
 
-- **Red Cypher 3.0:** Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed, with the final round on 27 September 2026.
+- **[Red Cypher 3.0](https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/):** Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed, with the final round on 27 September 2026.
 - **Capture the Throne 2026:** Inter-university CTF by NSBM's Circle of Cloud and Cyber Innovations, held on 14 July 2026 with 24 teams from across Sri Lanka.
-- **Hacktitude 2025:** ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.
+- **[Hacktitude 2025](https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz):** ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.
 - **OmniCTF 2026:** Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026.
 - **Athena CTF 2026:** 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams.
 - **Animus 1.0:** Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. Placed 6th.
