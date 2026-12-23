@@ -8,9 +8,9 @@
   <!--
     LAYOUT CONTRACT (A4, 210 x 297 mm)
       margins        16 mm sides, 12 mm top, 11 mm bottom  -> 178 x 274 mm live area
-      rhythm         4.19 mm body line box (9 pt at 1.32)
+      rhythm         4.09 mm body line box (9 pt at 1.29)
       header         26 mm, set by the 26 x 26 mm uncropped square photo
-      gap            4.3 mm between blocks, 2.8 mm between entries
+      gap            2.5 mm between blocks, 1.2 mm between entries
       headings       7.8 pt bold, 0.05em tracking, 0.3 pt rule
       accent         #2b6cb0 on headings and header links only
       substance      every fact from the previous version, stated once;
@@ -49,9 +49,9 @@
       --rule: #dbe9f7;
       --dot: #9db9d8;
 
-      --line: 4.19mm;      /* body rhythm: 9 pt x 1.32 */
-      --gap: 4.3mm;         /* block gap */
-      --entry-gap: 2.8mm;    /* gap between entries */
+      --line: 4.09mm;      /* body rhythm: 9 pt x 1.29 */
+      --gap: 2.5mm;         /* block gap */
+      --entry-gap: 1.2mm;    /* gap between entries */
     }
 
     @page {
@@ -65,7 +65,7 @@
       margin: 0;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
       font-size: 9pt;
-      line-height: 1.32;
+      line-height: 1.29;
       color: var(--body);
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
@@ -123,7 +123,7 @@
     /* ---------- summary ---------- */
 
     .summary {
-      margin: var(--gap) 0 0;
+      margin: 0;
       max-width: none;
     }
 
@@ -132,8 +132,8 @@
     section { margin-top: var(--gap); }
 
     h2 {
-      margin: 0 0 2.0mm;
-      padding-bottom: 1.1mm;
+      margin: 0 0 0.9mm;
+      padding-bottom: 0.8mm;
       border-bottom: 0.3pt solid var(--rule);
       font-size: 7.8pt;
       font-weight: 700;
@@ -182,7 +182,7 @@
     li {
       position: relative;
       padding-left: 3.2mm;
-      margin-bottom: 0.6mm;
+      margin-bottom: 0.3mm;
     }
 
     li:last-child { margin-bottom: 0; }
@@ -200,38 +200,20 @@
 
     .desc { margin: 0.4mm 0 0; }
 
-    /* ---------- skills: 28 mm label column ---------- */
+    /* ---------- skills and awards: single flowing lines (no columns, so ATS parsers cannot glue label and value together) ---------- */
 
-    .skills {
-      display: grid;
-      grid-template-columns: 28mm 1fr;
-      column-gap: 5mm;
-      row-gap: 1.2mm;
+    .skill-line,
+    .award-line {
       margin: 0;
       font-size: 8.9pt;
       line-height: 1.4;
     }
 
-    .skills dt {
-      font-weight: 600;
-      color: var(--ink);
-    }
+    .skill-line + .skill-line { margin-top: 0.6mm; }
+    .award-line + .award-line { margin-top: 0.5mm; }
 
-    .skills dd { margin: 0; }
-
-    /* ---------- awards: 16 mm placement column ---------- */
-
-    .awards {
-      display: grid;
-      grid-template-columns: 16mm 1fr;
-      column-gap: 5mm;
-      row-gap: 1.0mm;
-      margin: 0;
-      font-size: 8.8pt;
-      line-height: 1.4;
-    }
-
-    .awards .place {
+    .skill-line strong,
+    .award-line strong {
       font-weight: 600;
       color: var(--ink);
     }
@@ -246,7 +228,8 @@
     }
 
     footer p { margin: 0; }
-    footer p + p { margin-top: 1mm; }
+    footer p + p { margin-top: 0.6mm; }
+    footer .visa { font-weight: 600; }
 
     /* ---------- screen preview only ---------- */
 
@@ -278,11 +261,14 @@
     <img class="photo" src="photo.jpg" alt="NM. Roshaan Akther" width="300" height="300">
   </header>
 
-  <p class="summary">
-    Founder of openvoidnet LLC, the company behind Voidnet and VoidAI. I built the
-    infrastructure AI products run on: authentication, authorization, routing, and metering
-    for MCP tools and LLM models. Voidnet is in public beta.
-  </p>
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Founder of openvoidnet LLC, the company behind Voidnet and VoidAI. Built the
+      infrastructure AI products run on: authentication, authorization, routing, and metering
+      for MCP tools and LLM APIs. Voidnet is in public beta.
+    </p>
+  </section>
 
   <section>
     <h2>Experience</h2>
@@ -292,11 +278,12 @@
         <h3>openvoidnet LLC</h3>
         <span class="when">Jun 2025 to Nov 2026</span>
       </div>
-      <p class="meta">Founder &amp; Engineer, full-time · Sammanthurai, Sri Lanka · <a href="https://openvoidnet.com">openvoidnet.com</a></p>
+      <p class="meta">Founder &amp; Engineer, part-time initially, then full-time · Sammanthurai, Sri Lanka · <a href="https://openvoidnet.com">openvoidnet.com</a></p>
       <ul>
-        <li>Founded openvoidnet and shipped Voidnet in public beta: MCP tools and OpenAI-compatible LLM models published once, called through one URL and one key by developers and agents, and by consumers inside VoidAI.</li>
-        <li>Built the stateless request path (MCP 2026-07-28: no sessions or initialize handshake, so it scales horizontally): credential and purchase checks, fair per-app rate and meter limits, routing that hides publisher URLs and buyer keys, and metering with wallet billing, an 80/20 publisher split, and weekly Stripe payouts.</li>
-        <li>Implemented the identity layer: OAuth 2.0 with PKCE and token refresh, plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs.</li>
+        <li>Founded openvoidnet and shipped Voidnet in public beta with 60+ MCP tools and OpenAI-compatible LLM models from 4 external publishers, published once and called through one URL and one key by developers, agents and 40+ customers, and by around 50 consumers inside VoidAI.</li>
+        <li>Built the stateless request path (MCP 2026-07-28: no sessions or initialize handshake, so it scales horizontally, load-tested at 25,000 requests/second): credential and purchase checks, fair per-app rate and meter limits, and routing that hides publisher URLs and buyer keys.</li>
+        <li>Built metering and billing on that path: wallet billing, an 80/20 publisher split, and weekly Stripe payouts.</li>
+        <li>Deployed Ory Hydra as the Voidnet identity provider for MCP apps, with OAuth 2.0 (PKCE and token refresh), OIDC call-time identity, and Sign in with Voidnet using short-lived, audience-bound JWTs, so apps can identify the buyer behind each call.</li>
       </ul>
     </div>
 
@@ -305,8 +292,9 @@
         <h3>SN Constructions (Pvt) Ltd · IT Technician</h3>
         <span class="when">Aug 2025 to Nov 2025</span>
       </div>
+      <p class="meta">Full-time · Sammanthurai, Sri Lanka</p>
       <ul>
-        <li>Handled compliance documentation, work scheduling, and project coordination.</li>
+        <li>Handled 15 to 20 compliance documents, work scheduling, and project coordination.</li>
       </ul>
     </div>
   </section>
@@ -327,7 +315,7 @@
         <h3>PurchAI</h3>
         <span class="when">TypeScript</span>
       </div>
-      <p class="desc">Agentic commerce application with a recommendation and search re-ranking backend. Led the university team.</p>
+      <p class="desc">Agentic commerce application with a recommendation and search re-ranking backend. Led the 5-member university team.</p>
     </div>
 
     <div class="entry">
@@ -341,18 +329,11 @@
 
   <section>
     <h2>Skills</h2>
-    <dl class="skills">
-      <dt>Backend &amp; APIs</dt>
-      <dd>Go, TypeScript, Python, JSON-RPC, OAuth 2.0, API gateways, MCP</dd>
-      <dt>AI &amp; tooling</dt>
-      <dd>LLM APIs, OpenAI-compatible endpoints, RAG, CLI tooling</dd>
-      <dt>Web</dt>
-      <dd>React, Next.js, JavaScript, HTML and CSS, Chrome extensions, IndexedDB</dd>
-      <dt>Infrastructure</dt>
-      <dd>PostgreSQL, Docker, AWS, Vercel, Linux</dd>
-      <dt>Engineering</dt>
-      <dd>System architecture, multi-tenancy, product design, root cause analysis, technical leadership</dd>
-    </dl>
+    <p class="skill-line"><strong>Backend &amp; APIs:</strong> Go, TypeScript, Python, JSON-RPC, OAuth 2.0, API gateways, MCP</p>
+    <p class="skill-line"><strong>AI &amp; tooling:</strong> LLM APIs, OpenAI-compatible endpoints, RAG, CLI tooling</p>
+    <p class="skill-line"><strong>Web:</strong> React, Next.js, JavaScript, HTML and CSS, Chrome extensions, IndexedDB</p>
+    <p class="skill-line"><strong>Infrastructure:</strong> PostgreSQL, Docker, AWS, Vercel, Linux</p>
+    <p class="skill-line"><strong>Engineering:</strong> System architecture, multi-tenancy, product design, root cause analysis, technical leadership</p>
   </section>
 
   <section>
@@ -371,7 +352,7 @@
         <h3>ICST University Park</h3>
         <span class="when">Jan 2027 to Dec 2027 (expected)</span>
       </div>
-      <p class="meta">Bachelor's in Computer Science</p>
+      <p class="meta">Bachelor in Computer Science</p>
     </div>
 
     <div class="entry">
@@ -385,19 +366,14 @@
 
   <section>
     <h2>Awards</h2>
-    <div class="awards">
-      <span class="place">4th place</span>
-      <span>AgenTrix 2026, 12-hour inter-university agentic AI hackathon, University of Ruhuna ComES</span>
-      <span class="place">6th place</span>
-      <span>Animus 1.0, national jeopardy capture-the-flag, University of Ruhuna CSSC</span>
-      <span class="place">Finalist</span>
-      <span>Red Cypher 3.0, inter-university CTF, 105 teams from 16 universities</span>
-    </div>
+    <p class="award-line"><strong>4th place, 3-member team</strong> — AgenTrix 2026, 12-hour inter-university agentic AI hackathon, University of Ruhuna ComES</p>
+    <p class="award-line"><strong>6th place, 4-member team</strong> — Animus 1.0, national jeopardy capture-the-flag, University of Ruhuna CSSC</p>
+    <p class="award-line"><strong>Finalist</strong> — Red Cypher 3.0, inter-university CTF, 105 teams from 16 universities</p>
   </section>
 
   <footer>
     <p>Tamil native · English near fluent · Sinhala basic</p>
-    <p>Open to full-time AI Engineering, Systems Engineering, and Product Development roles. Onsite preferred.</p>
+    <p>Open to full-time AI Engineering, Systems Engineering, and Product Development roles in the UAE, onsite preferred. <span class="visa">Available within 10 days on a visit visa, or on a company-sponsored visa.</span></p>
   </footer>
 
 </body>
