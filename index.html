@@ -503,7 +503,7 @@
       color: var(--blue);
       text-decoration-thickness: 2px;
     }
-    /* Grouping headings inside Selected Work */
+    /* Grouping headings inside Selected Projects */
     .group-title { margin: 2rem 0 0.5rem; }
     .group-title:first-of-type { margin-top: 1rem; }
     .group-note { color: var(--muted); margin: 0 0 1rem; }
@@ -747,7 +747,7 @@
           <a class="btn" href="mailto:roshaanakther.nrf@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email me</span></a>
           <a class="btn btn-secondary" href="https://www.linkedin.com/in/roshaanakther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>
           <a class="btn btn-secondary" href="https://github.com/roshaan-akther"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
-          <a class="btn btn-ghost" href="#projects"><span>See selected work</span></a>
+          <a class="btn btn-ghost" href="#projects"><span>See selected projects</span></a>
         </div>
       </div>
 
@@ -765,10 +765,9 @@
             <a class="icon-link" href="https://openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>openvoidnet.com</span></a>
           </p>
           <ul>
-            <li>Founded openvoidnet and shipped Voidnet in public beta with 60+ MCP tools and OpenAI-compatible LLM models from 4 external publishers, published once and called through one URL and one key by developers, agents and 40+ customers, and by around 50 consumers inside VoidAI, where the same apps also appear in Void Store.</li>
-            <li>Built the stateless MCP 2026-07-28 request path (no sessions or initialize handshake, so it scales horizontally, load-tested at 25,000 requests/second): credential and purchase checks, fair per-app rate and meter limits on a rolling 30-day window, and routing that hides publisher URLs and buyer keys, so publishers only ever see their own publisher key.</li>
-            <li>Built the billing layer around it: prepaid wallet balances, per-request or per-token metering, an 80/20 publisher split locked per app, and weekly Stripe Connect payouts.</li>
-            <li>Deployed Ory Hydra as the identity provider behind the gateway, with custom auth flows: OAuth 2.0 client credentials, authorization code with PKCE and token refresh (RFC 8414 and RFC 9728 discovery, JWKS), plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys, so MCP apps can identify the buyer behind each call.</li>
+            <li>Built openvoidnet as one stateless MCP (2026-07-28, no sessions or handshake) and OpenAI-compatible LLM ecosystem: apps are published on <a href="https://openvoidnet.com">Voidnet</a> and listed in the Voidnet Marketplace and <a href="https://chat.openvoidnet.com">VoidAI</a> Store, and the same account and purchase works for developers calling them by API and MCP from their own agents and for consumers using them inside VoidAI.</li>
+            <li>Voidnet is the developer side: 60+ MCP tools and OpenAI-compatible LLM models from 4 external publishers for 40+ customers, with credential and purchase checks, per-app rate and meter limits on a rolling 30-day window, routing that hides publisher URLs and buyer keys so publishers only ever see their own publisher key, prepaid wallet balances, per-request or per-token metering, an 80/20 publisher split locked per app, weekly Stripe Connect payouts, and deployed Ory Hydra identity behind the gateway (custom auth flows, OAuth 2.0 client credentials, authorization code with PKCE and token refresh, RFC 8414 and RFC 9728 discovery, JWKS, OIDC call-time identity, and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys) so MCP apps can identify the buyer behind each call.</li>
+            <li>VoidAI is the consumer side for around 50 consumers: its chat runs marketplace apps with live search and code execution, creating shareable sites, mindmaps, notes, and documents from workspace uploads and 80MB per-user Cloudflare R2 storage, with public shares through Void Share.</li>
           </ul>
         </div>
 
@@ -782,9 +781,24 @@
       </section>
 
       <section id="projects">
-        <h2>Selected Work</h2>
+        <h2>Selected Projects</h2>
         <h3 class="group-title">Independent projects</h3>
         <div class="projects-grid">
+
+          <div class="project">
+            <h4><a class="icon-link" href="https://chat.openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>VoidAI</span></a></h4>
+            <p class="meta-line">Next.js · React · Live product</p>
+            <p>
+              AI chat workspace that searches the live web, opens sources, runs
+              code snippets, and builds shareable sites and documents. Workspace
+              uploads, personal storage, notes, mindmaps, and marketplace apps
+              sit alongside the chat. Public shares render through Void Share.
+            </p>
+            <p class="links">
+              <a class="icon-link" href="https://chat.openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Live chat</span></a>
+              <a class="icon-link" href="https://share.openvoidnet.com/p/50a49382-513a-470a-e99-119a2e9b1cb7"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Void Share example</span></a>
+            </p>
+          </div>
 
           <div class="project">
             <h4><a class="icon-link" href="https://github.com/openvoidnet/voidnet-cli"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>voidnet-cli</span></a></h4>
@@ -820,7 +834,7 @@
             <h4><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>PurchAI</span></a></h4>
             <p class="meta-line">TypeScript · University team project, led by me</p>
             <p>
-              An agentic commerce application with a recommendation and
+              An agentic commerce system with recommendation and
               search re-ranking backend. Led the 5-member university team.
             </p>
             <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
@@ -834,6 +848,21 @@
               openvoidnet. One Layer 1 coin can be divided into many Layer 2
               coins, and one Layer 2 coin into many Layer 3 coins. The
               value of each coin is tied to the value of the main coin.
+            </p>
+          </div>
+
+          <div class="project">
+            <h4><a class="icon-link" href="https://share.openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Void Share</span></a></h4>
+            <p class="meta-line">Next.js · React · Public share viewer</p>
+            <p>
+              Public viewer for shared VoidAI chats and artifacts: mindmaps,
+              notes, PDFs, slides, documents, and sandboxed HTML rendered
+              without sign-in, with link previews, feedback, and a path back
+              to chat.
+            </p>
+            <p class="links">
+              <a class="icon-link" href="https://share.openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Live viewer</span></a>
+              <a class="icon-link" href="https://share.openvoidnet.com/p/50a49382-513a-4704-ae99-119a2e9b1cb7"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>Gold brief example</span></a>
             </p>
           </div>
 
@@ -907,13 +936,13 @@
         <h2>Hackathon Participations</h2>
         <p>I participated in all of these as part of a team.</p>
         <ul>
-          <li><strong><a href="https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/">Red Cypher 3.0</a>:</strong> Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed. I was a finalist at the final round on 27 September 2026.</li>
-          <li><strong><a href="https://nsbm.ac.lk/nsbms-circle-of-cloud-cyber-innovations-successfully-concludes-capture-the-throne-2026">Capture the Throne 2026</a>:</strong> Inter-university CTF by the Circle of Cloud and Cyber Innovations at NSBM, held on 14 July 2026 with 24 teams from across Sri Lanka.</li>
-          <li><strong><a href="https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz">Hacktitude 2025</a>:</strong> The first hackathon of ICST University Park, held 24 to 26 April 2025, where 45 projects were developed.</li>
-          <li><strong><a href="https://omnictf.com/">OmniCTF 2026</a>:</strong> Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026.</li>
-          <li><strong><a href="https://athena-ctf.com/events/athena-ctf-2026">Athena CTF 2026</a>:</strong> 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams.</li>
-          <li><strong><a href="https://animus-ctf.com/">Animus 1.0</a>:</strong> Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. I placed 6th with a 4-member team.</li>
-          <li><strong><a href="https://www.eng.ruh.ac.lk/agentrix-2026-comes-launches-an-inter-university-platform-for-agentic-ai-innovation/">AgenTrix 2026</a>:</strong> 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. I placed 4th with a 3-member team.</li>
+          <li><strong><a href="https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/">Red Cypher 3.0</a>:</strong> Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed. As team Prevail Stars, I was a finalist at the final round on 27 September 2026.</li>
+          <li><strong><a href="https://nsbm.ac.lk/nsbms-circle-of-cloud-cyber-innovations-successfully-concludes-capture-the-throne-2026">Capture the Throne 2026</a>:</strong> Inter-university CTF by the Circle of Cloud and Cyber Innovations at NSBM, held on 14 July 2026 with 24 teams from across Sri Lanka. Placed 4th with team Prevail Stars.</li>
+          <li><strong><a href="https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz">Hacktitude 2025</a>:</strong> The first hackathon of ICST University Park, a 48-hour intense hackathon held 24 to 26 April 2025. Competed with team Cicada, leading a no-code/low-code food delivery app as the core technical person.</li>
+          <li><strong><a href="https://omnictf.com/">OmniCTF 2026</a>:</strong> Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026. Competed with team Prevail Stars.</li>
+          <li><strong><a href="https://athena-ctf.com/events/athena-ctf-2026">Athena CTF 2026</a>:</strong> 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams. Competed with team Prevail Stars.</li>
+          <li><strong><a href="https://animus-ctf.com/">Animus 1.0</a>:</strong> Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. I placed 6th with Prevail Stars, a 4-member team.</li>
+          <li><strong><a href="https://www.eng.ruh.ac.lk/agentrix-2026-comes-launches-an-inter-university-platform-for-agentic-ai-innovation/">AgenTrix 2026</a>:</strong> 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. I placed 4th with Prevail Stars, a 3-member team.</li>
         </ul>
       </section>
 
