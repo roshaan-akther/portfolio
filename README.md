@@ -13,7 +13,6 @@ NM. Roshaan Akther (also known as Roshaan Akther) is a Sri Lankan systems engine
 | Target roles | AI Engineering, Systems Engineering, Product Development |
 | Availability | Open to full-time work in any country, onsite preferred, remote considered |
 | Preferred countries | UAE, Australia, United States |
-| Visa | Can obtain a UAE visa. Sponsorship required for other countries |
 | Founded | openvoidnet LLC, June 2025 |
 | Languages | Tamil (native), English (near fluent), Sinhala (basic) |
 | Email | roshaanakther.nrf@gmail.com |
@@ -76,7 +75,8 @@ Each of these was a team participation.
 
 ## Education
 
-- **ICST University Park, Feb 2025 to Dec 2026 (expected):** Higher National Diploma in Information Technology.
+- **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
+- **ICST University Park, Jan 2027 to Dec 2027 (expected):** Bachelor's in Computer Science.
 - **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** Three S grades in the Engineering Technology stream, including General Studies. Coursework covered electronics, mechanical technology, and languages.
 
 ## Skills

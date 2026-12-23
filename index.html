@@ -264,7 +264,7 @@
       grid-template-areas:
         "intro intro photo"
         "buttons buttons buttons"
-        "avail pref visa";
+        "avail avail pref";
       gap: 1rem;
       align-items: stretch;
       padding: 2rem 0 2.5rem;
@@ -335,7 +335,6 @@
     .bento-intro { grid-area: intro; background: transparent; }
     .bento-avail { grid-area: avail; align-self: start; }
     .bento-pref { grid-area: pref; align-self: start; }
-    .bento-visa { grid-area: visa; align-self: start; }
 
     .buttons {
       display: flex;
@@ -632,7 +631,7 @@
 
       .hero {
         grid-template-columns: 1fr;
-        grid-template-areas: "title" "role" "photo" "copy" "buttons" "avail" "pref" "visa";
+        grid-template-areas: "title" "role" "photo" "copy" "buttons" "avail" "pref";
         gap: 0.85rem;
         padding: 1.25rem 0 2rem;
       }
@@ -737,10 +736,6 @@
         <div class="bento-cell bento-pref">
           <h2 class="bento-title">Preferred countries</h2>
           <p>UAE, Australia, United States.</p>
-        </div>
-        <div class="bento-cell bento-visa">
-          <h2 class="bento-title">Visa</h2>
-          <p>Can obtain a UAE visa. Sponsorship required for other countries.</p>
         </div>
         <div class="buttons">
           <a class="btn" href="mailto:roshaanakther.nrf@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email me</span></a>
@@ -921,8 +916,14 @@
 
         <div class="edu">
           <h3>ICST University Park</h3>
-          <span class="when">Feb 2025 to Dec 2026 (expected)</span>
+          <span class="when">Feb 2025 to Dec 2026</span>
           <p>Higher National Diploma in Information Technology.</p>
+        </div>
+
+        <div class="edu">
+          <h3>ICST University Park</h3>
+          <span class="when">Jan 2027 to Dec 2027 (expected)</span>
+          <p>Bachelor's in Computer Science.</p>
         </div>
 
         <div class="edu">
