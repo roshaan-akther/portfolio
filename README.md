@@ -1,6 +1,6 @@
 # NM. Roshaan Akther | Systems Engineer
 
-NM. Roshaan Akther (also known as Roshaan Akther) is a Sri Lankan systems engineer based in Sammanthurai, Sri Lanka. He founded openvoidnet LLC, the company behind Voidnet and VoidAI. He is open to full-time AI Engineering, Systems Engineering, and Product Development roles worldwide, with onsite work preferred.
+NM. Roshaan Akther (also known as Roshaan Akther) is a Sri Lankan systems engineer based in Sammanthurai, Sri Lanka. He founded openvoidnet LLC, the company behind Voidnet and VoidAI. He is open to full-time AI Engineering, Systems Engineering, and Backend Engineering roles worldwide, with onsite work preferred.
 
 ## At a glance
 
@@ -10,7 +10,7 @@ NM. Roshaan Akther (also known as Roshaan Akther) is a Sri Lankan systems engine
 | Also known as | Roshaan Akther |
 | Nationality | Sri Lankan |
 | Based | Sammanthurai, Sri Lanka |
-| Target roles | AI Engineering, Systems Engineering, Product Development |
+| Target roles | AI Engineering, Systems Engineering, Backend Engineering |
 | Availability | Open to full-time work in the UAE, onsite preferred |
 | Preferred countries | UAE only |
 | Visa | Can travel to the UAE within 10 days on a visit visa, or relocate on a company-sponsored visa. Both options work |
@@ -77,7 +77,7 @@ Each of these was a team participation.
 ## Education
 
 - **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
-- **ICST University Park, Jan 2027 to Dec 2027 (expected):** Bachelor in Computer Science.
+- **ICST University Park, Jan 2027 to Dec 2027 (planned):** Bachelor in Computer Science.
 - **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** Three S grades in the Engineering Technology stream, including General Studies. Coursework covered electronics, mechanical technology, and languages.
 
 ## Skills
