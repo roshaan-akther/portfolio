@@ -111,7 +111,7 @@ The CV is generated from `cv/cv.html`; rebuild it after editing the source:
 ```bash
 cd cv
 google-chrome --headless=new --no-pdf-header-footer \
-  --print-to-pdf=../roshaan_akther_cv.pdf cv.html
+  --print-to-pdf=../Roshaan_Akther_Systems_Engineer_CV.pdf cv.html
 ```
 
 It is a single A4 page at 16 mm side, 12 mm top, and 11 mm bottom margins, and it overflows to a second page if more than about three lines are added.
@@ -124,8 +124,9 @@ Keep these files together in the repository:
 | `roshaan_akther_headshot.jpg` | Hero photo, lightbox, and JSON-LD image |
 | `roshaan_akther_headshot.webp` | Hero photo, 600 px (default `srcset` candidate) |
 | `roshaan_akther_headshot-300.webp` | Hero photo, 300 px (narrow screens) |
-| `roshaan_akther_cv.pdf` | "Download CV" button |
-| `cv/cv.html` | Source for `roshaan_akther_cv.pdf` (A4, one page, print styles) |
+| `Roshaan_Akther_Systems_Engineer_CV.pdf` | "Download CV" button (default copy) |
+| `Roshaan_Akther_Backend_Engineer_CV.pdf`, `Roshaan_Akther_AI_Engineer_CV.pdf` | Role-tailored copies of the same CV, header role line only |
+| `cv/cv.html` | Source for `Roshaan_Akther_Systems_Engineer_CV.pdf` (A4, one page, print styles) |
 | `cv/photo.jpg`, `cv/fonts/*.woff2` | Assets the CV source uses: headshot at print size and self-hosted Inter |
 | `og-image.jpg` | 1200x630 social card for LinkedIn, X, and Slack previews |
 | `favicon.png`, `favicon.ico` | Browser tab icon, from the headshot (PNG 64 px; ICO 64, 48, 32, and 16 px) |
