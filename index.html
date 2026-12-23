@@ -264,7 +264,7 @@
       grid-template-areas:
         "intro intro photo"
         "buttons buttons buttons"
-        "avail pref visa";
+        "avail avail pref";
       gap: 1rem;
       align-items: stretch;
       padding: 2rem 0 2.5rem;
@@ -335,8 +335,6 @@
     .bento-intro { grid-area: intro; background: transparent; }
     .bento-avail { grid-area: avail; align-self: start; }
     .bento-pref { grid-area: pref; align-self: start; }
-    .bento-visa { grid-area: visa; align-self: start; }
-    .visa-note { color: var(--blue-dark); }
 
     .buttons {
       display: flex;
@@ -633,7 +631,7 @@
 
       .hero {
         grid-template-columns: 1fr;
-        grid-template-areas: "title" "role" "photo" "copy" "buttons" "avail" "pref" "visa";
+        grid-template-areas: "title" "role" "photo" "copy" "buttons" "avail" "pref";
         gap: 0.85rem;
         padding: 1.25rem 0 2rem;
       }
@@ -733,15 +731,11 @@
         </div>
         <div class="bento-cell bento-avail">
           <h2 class="bento-title">Availability</h2>
-          <p>Open to full-time work in the UAE, onsite preferred.</p>
+          <p>Open to full-time work in any country, onsite preferred, remote considered.</p>
         </div>
         <div class="bento-cell bento-pref">
           <h2 class="bento-title">Preferred countries</h2>
-          <p>UAE only.</p>
-        </div>
-        <div class="bento-cell bento-visa">
-          <h2 class="bento-title">Visa</h2>
-          <p>Can travel to the UAE within 10 days on a visit visa, or relocate on a company-sponsored visa. <span class="visa-note">Both options work.</span></p>
+          <p>UAE, Australia, United States.</p>
         </div>
         <div class="buttons">
           <a class="btn" href="mailto:roshaanakther.nrf@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email me</span></a>
@@ -760,15 +754,15 @@
             <span class="when">Jun 2025 to Nov 2026</span>
           </div>
           <p class="meta-line">
-            Founder and Engineer, part-time initially, then full-time. I founded openvoidnet in June 2025.
+            Founder and Engineer, full-time. I founded openvoidnet in June 2025.
             It operates Voidnet and VoidAI.
             <a class="icon-link" href="https://openvoidnet.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg><span>openvoidnet.com</span></a>
           </p>
           <ul>
-            <li>Founded openvoidnet and shipped Voidnet in public beta with 60+ MCP tools and OpenAI-compatible LLM models from 4 external publishers, published once and called through one URL and one key by developers, agents and 40+ customers, and by around 50 consumers inside VoidAI, where the same apps also appear in Void Store.</li>
-            <li>Built the stateless MCP 2026-07-28 request path (no sessions or initialize handshake, so it scales horizontally, load-tested at 25,000 requests/second): credential and purchase checks, fair per-app rate and meter limits on a rolling 30-day window, and routing that hides publisher URLs and buyer keys, so publishers only ever see their own publisher key.</li>
+            <li>Founded openvoidnet and shipped Voidnet in public beta: MCP tools and OpenAI-compatible LLM models published once, called through one URL and one key by developers and agents, and by consumers inside VoidAI, where the same apps also appear in Void Store.</li>
+            <li>Built the stateless MCP 2026-07-28 request path (no sessions or initialize handshake, so it scales horizontally): credential and purchase checks, fair per-app rate and meter limits on a rolling 30-day window, and routing that hides publisher URLs and buyer keys, so publishers only ever see their own publisher key.</li>
             <li>Built the billing layer around it: prepaid wallet balances, per-request or per-token metering, an 80/20 publisher split locked per app, and weekly Stripe Connect payouts.</li>
-            <li>Deployed Ory Hydra as the identity provider behind the gateway, with custom auth flows: OAuth 2.0 client credentials, authorization code with PKCE and token refresh (RFC 8414 and RFC 9728 discovery, JWKS), plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys, so MCP apps can identify the buyer behind each call.</li>
+            <li>Implemented the identity layer: OAuth 2.0 client credentials, authorization code with PKCE and token refresh (RFC 8414 and RFC 9728 discovery, JWKS), plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys.</li>
           </ul>
         </div>
 
@@ -777,7 +771,7 @@
             <h3>SN Constructions (Pvt) Ltd: IT Technician</h3>
             <span class="when">Aug 2025 to Nov 2025</span>
           </div>
-          <p>I worked as an IT Technician at SN Constructions (Pvt) Ltd, while founding openvoidnet. My work covered 15 to 20 compliance documents, work scheduling, and project coordination.</p>
+          <p>I worked as an IT Technician at SN Constructions (Pvt) Ltd, while founding openvoidnet. My work covered compliance documentation, work scheduling, and project coordination.</p>
         </div>
       </section>
 
@@ -821,7 +815,7 @@
             <p class="meta-line">TypeScript · University team project, led by me</p>
             <p>
               An agentic commerce application with a recommendation and
-              search re-ranking backend. Led the 5-member university team.
+              search re-ranking backend.
             </p>
             <p class="links"><a class="icon-link" href="https://github.com/roshaan-akther/PurchAI"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></p>
           </div>
@@ -832,8 +826,8 @@
             <p>
               An early blockchain prototype I built before founding
               openvoidnet. One Layer 1 coin can be divided into many Layer 2
-              coins, and one Layer 2 coin into many Layer 3 coins. The
-              value of each coin is tied to the value of the main coin.
+              coins, and one Layer 2 coin into many Layer 3 coins. Each
+              coin's value is tied to the value of the main coin.
             </p>
           </div>
 
@@ -908,12 +902,12 @@
         <p>I participated in all of these as part of a team.</p>
         <ul>
           <li><strong><a href="https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/">Red Cypher 3.0</a>:</strong> Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed. I was a finalist at the final round on 27 September 2026.</li>
-          <li><strong><a href="https://nsbm.ac.lk/nsbms-circle-of-cloud-cyber-innovations-successfully-concludes-capture-the-throne-2026">Capture the Throne 2026</a>:</strong> Inter-university CTF by the Circle of Cloud and Cyber Innovations at NSBM, held on 14 July 2026 with 24 teams from across Sri Lanka.</li>
-          <li><strong><a href="https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz">Hacktitude 2025</a>:</strong> The first hackathon of ICST University Park, held 24 to 26 April 2025, where 45 projects were developed.</li>
+          <li><strong><a href="https://nsbm.ac.lk/nsbms-circle-of-cloud-cyber-innovations-successfully-concludes-capture-the-throne-2026">Capture the Throne 2026</a>:</strong> Inter-university CTF by NSBM's Circle of Cloud and Cyber Innovations, held on 14 July 2026 with 24 teams from across Sri Lanka.</li>
+          <li><strong><a href="https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz">Hacktitude 2025</a>:</strong> ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.</li>
           <li><strong><a href="https://omnictf.com/">OmniCTF 2026</a>:</strong> Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026.</li>
           <li><strong><a href="https://athena-ctf.com/events/athena-ctf-2026">Athena CTF 2026</a>:</strong> 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams.</li>
-          <li><strong><a href="https://animus-ctf.com/">Animus 1.0</a>:</strong> Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. I placed 6th with a 4-member team.</li>
-          <li><strong><a href="https://www.eng.ruh.ac.lk/agentrix-2026-comes-launches-an-inter-university-platform-for-agentic-ai-innovation/">AgenTrix 2026</a>:</strong> 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. I placed 4th with a 3-member team.</li>
+          <li><strong><a href="https://animus-ctf.com/">Animus 1.0</a>:</strong> Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. I placed 6th.</li>
+          <li><strong><a href="https://www.eng.ruh.ac.lk/agentrix-2026-comes-launches-an-inter-university-platform-for-agentic-ai-innovation/">AgenTrix 2026</a>:</strong> 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. I placed 4th.</li>
         </ul>
       </section>
 
@@ -929,7 +923,7 @@
         <div class="edu">
           <h3>ICST University Park</h3>
           <span class="when">Jan 2027 to Dec 2027 (expected)</span>
-          <p>Bachelor in Computer Science.</p>
+          <p>Bachelor's in Computer Science.</p>
         </div>
 
         <div class="edu">

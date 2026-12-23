@@ -11,9 +11,8 @@ NM. Roshaan Akther (also known as Roshaan Akther) is a Sri Lankan systems engine
 | Nationality | Sri Lankan |
 | Based | Sammanthurai, Sri Lanka |
 | Target roles | AI Engineering, Systems Engineering, Product Development |
-| Availability | Open to full-time work in the UAE, onsite preferred |
-| Preferred countries | UAE only |
-| Visa | Can travel to the UAE within 10 days on a visit visa, or relocate on a company-sponsored visa. Both options work |
+| Availability | Open to full-time work in any country, onsite preferred, remote considered |
+| Preferred countries | UAE, Australia, United States |
 | Founded | openvoidnet LLC, June 2025 |
 | Languages | Tamil (native), English (near fluent), Sinhala (basic) |
 | Email | roshaanakther.nrf@gmail.com |
@@ -47,18 +46,18 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 
 ## Experience
 
-- **openvoidnet LLC, Jun 2025 to Nov 2026:** Founder and Engineer, part-time initially, then full-time.
-  - Founded openvoidnet and shipped Voidnet in public beta with 60+ MCP tools and OpenAI-compatible LLM models from 4 external publishers, published once and called through one URL and one key by developers, agents and 40+ customers, and by around 50 consumers inside VoidAI, where the same apps also appear in Void Store.
-  - Built the stateless MCP 2026-07-28 request path (no sessions or initialize handshake, so it scales horizontally, load-tested at 25,000 requests/second): credential and purchase checks, fair per-app rate and meter limits on a rolling 30-day window, and routing that hides publisher URLs and buyer keys, so publishers only ever see their own publisher key.
+- **openvoidnet LLC, Jun 2025 to Nov 2026:** Founder and Engineer, full-time.
+  - Founded openvoidnet and shipped Voidnet in public beta: MCP tools and OpenAI-compatible LLM models published once, called through one URL and one key by developers and agents, and by consumers inside VoidAI, where the same apps also appear in Void Store.
+  - Built the stateless MCP 2026-07-28 request path (no sessions or initialize handshake, so it scales horizontally): credential and purchase checks, fair per-app rate and meter limits on a rolling 30-day window, and routing that hides publisher URLs and buyer keys, so publishers only ever see their own publisher key.
   - Built the billing layer around it: prepaid wallet balances, per-request or per-token metering, an 80/20 publisher split locked per app, and weekly Stripe Connect payouts.
-  - Deployed Ory Hydra as the identity provider behind the gateway, with custom auth flows: OAuth 2.0 client credentials, authorization code with PKCE and token refresh (RFC 8414 and RFC 9728 discovery, JWKS), plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys, so MCP apps can identify the buyer behind each call.
-- **SN Constructions (Pvt) Ltd, Aug 2025 to Nov 2025:** IT Technician, while founding openvoidnet. Responsibilities included 15 to 20 compliance documents, work scheduling, and project coordination.
+  - Implemented the identity layer: OAuth 2.0 client credentials, authorization code with PKCE and token refresh (RFC 8414 and RFC 9728 discovery, JWKS), plus OIDC call-time identity and Sign in with Voidnet using short-lived, audience-bound JWTs verified offline against published keys.
+- **SN Constructions (Pvt) Ltd, Aug 2025 to Nov 2025:** IT Technician, while founding openvoidnet. Responsibilities included compliance documentation, work scheduling, and project coordination.
 
 ## Selected work
 
 - [voidnet-cli](https://github.com/openvoidnet/voidnet-cli): Go command-line client for Voidnet. Browser PKCE login, publisher commands, buyer calls, dry runs, MCP tools, OAuth token creation, JWKS, RFC 8414 and RFC 9728 metadata, LLM chat completions and model listing. Apache 2.0.
 - [webpad](https://github.com/roshaan-akther/webpad): Minimalist notepad Chrome extension using IndexedDB, available on the [Chrome Web Store](https://chromewebstore.google.com/detail/webpad/beefbdgadejpnodjpachicanbnfhhepj). GPL 3.0.
-- [PurchAI](https://github.com/roshaan-akther/PurchAI): Agentic commerce application in TypeScript. University team project led by Roshaan Akther with a 5-member team, using a recommendation and search re-ranking backend.
+- [PurchAI](https://github.com/roshaan-akther/PurchAI): Agentic commerce application in TypeScript. University team project led by Roshaan Akther, using a recommendation and search re-ranking backend.
 - **Quaxar:** Early Go blockchain prototype built before openvoidnet, in which one Layer 1 coin can be divided into many Layer 2 coins and one Layer 2 coin into many Layer 3 coins, each value tied to the main coin.
 - University team projects, most led by Roshaan Akther: [zero_trace](https://github.com/roshaan-akther/zero_trace), [careconn](https://github.com/roshaan-akther/careconn), [stylehub-uiux](https://github.com/roshaan-akther/stylehub-uiux), [cafulon-dbms-icst](https://github.com/roshaan-akther/cafulon-dbms-icst), and the [Student Scholarship Predictor](https://huggingface.co/spaces/RoshaanAkther/icst_assign01) Hugging Face Space.
 
@@ -67,17 +66,17 @@ openvoidnet LLC is the company behind Voidnet and VoidAI. Voidnet is in public b
 Each of these was a team participation.
 
 - **[Red Cypher 3.0](https://www.facebook.com/ieeeuor/posts/-happening-tomorrowthe-wait-is-almost-over-redcypher-30-final-round-is-just-one-/1419278433638199/):** Inter-university CTF by the IEEE Computer Society, University of Ruhuna. 105 teams from 16 universities competed, and he was a finalist at the final round on 27 September 2026.
-- **Capture the Throne 2026:** Inter-university CTF by the Circle of Cloud and Cyber Innovations at NSBM, held on 14 July 2026 with 24 teams from across Sri Lanka.
-- **[Hacktitude 2025](https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz):** The first hackathon of ICST University Park, held 24 to 26 April 2025, where 45 projects were developed.
+- **Capture the Throne 2026:** Inter-university CTF by NSBM's Circle of Cloud and Cyber Innovations, held on 14 July 2026 with 24 teams from across Sri Lanka.
+- **[Hacktitude 2025](https://www.linkedin.com/posts/icst-university-park_hacktitude2025-icstuniversitypark-hackathon-activity-7318952034039222272-Z7xz):** ICST University Park's first hackathon, held 24 to 26 April 2025, where 45 projects were developed.
 - **OmniCTF 2026:** Online jeopardy qualifiers run by OmniCYBR in Romania, held 17 to 19 July 2026.
 - **Athena CTF 2026:** 24-hour online jeopardy CTF by AstraQ Cyber Defence, held 18 to 19 July 2026 with over 500 teams.
-- **Animus 1.0:** Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. Placed 6th with a 4-member team.
-- **AgenTrix 2026:** 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. Placed 4th with a 3-member team.
+- **Animus 1.0:** Two-round national jeopardy CTF by the University of Ruhuna CSSC, with an online qualifier and on-site finale. Placed 6th.
+- **AgenTrix 2026:** 12-hour inter-university agentic AI hackathon by University of Ruhuna ComES, ending in a Colombo finale. Placed 4th.
 
 ## Education
 
 - **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
-- **ICST University Park, Jan 2027 to Dec 2027 (expected):** Bachelor in Computer Science.
+- **ICST University Park, Jan 2027 to Dec 2027 (expected):** Bachelor's in Computer Science.
 - **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** Three S grades in the Engineering Technology stream, including General Studies. Coursework covered electronics, mechanical technology, and languages.
 
 ## Skills
