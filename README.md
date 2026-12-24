@@ -77,7 +77,7 @@ Each of these was a team participation.
 
 ## Education
 
-- **ICST University Park, Feb 2025 to Dec 2026:** Higher National Diploma in Information Technology.
+- **ICST University Park, Feb 2025 to Dec 2026:** Higher Diploma in Information Technology (HDIT).
 - **ICST University Park, Jan 2027 to Dec 2027 (planned):** Bachelor in Computer Science.
 - **National School, Sammanthurai, GCE Advanced Level 2021 to 2023:** Three S grades in the Engineering Technology stream, including General Studies. Coursework covered electronics, mechanical technology, and languages.
 
